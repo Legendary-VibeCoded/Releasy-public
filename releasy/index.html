@@ -51,6 +51,13 @@ details.faq p{margin:0;padding:0 8px 22px;color:#A9B0C3;max-width:46em}
 .float-wrap{animation:floaty 6s ease-in-out infinite;will-change:transform}
 @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(-.25deg)}}
 @media (prefers-reduced-motion:reduce){.float-wrap{animation:none}}
+/* hero screenshot: a 3D plane that tilts a little towards the mouse, with a light glare (Overlay blend, stacked three times, like Releasy's 3D sway) */
+.tilt3d{perspective:1600px}
+.hero-shot{position:relative;overflow:hidden;border-radius:14px;border:1px solid #2A3147;box-shadow:0 30px 80px rgba(0,0,0,.5);isolation:isolate;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
+.hero-shot,.hero-shot:hover{transition:none}
+.hero-shot:hover{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.hero-shot .glare{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:.55;background:linear-gradient(115deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.5) 47%,rgba(255,255,255,.85) 50%,rgba(255,255,255,.5) 53%,rgba(255,255,255,0) 62%);background-size:320% 320%;background-position:var(--gx,50%) var(--gy,50%)}
+@media (prefers-reduced-motion:reduce){.hero-shot .glare{display:none}}
 .shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;transition:transform .25s ease}
 .shot:hover{transform:translateY(-2px)}
 .shot:focus-visible{outline:2px solid #8FA2FF;outline-offset:4px}
@@ -167,7 +174,7 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
 
   <!-- app screenshot -->
   <div style="flex:1.5 1 460px;min-width:0">
-    <div class="float-wrap"><button type="button" class="shot" data-full="img/looks-v2.webp" aria-label="Enlarge screenshot: the Look tab"><img src="img/looks-v2.webp" alt="Releasy editor on the Look tab, with a grid of looks and a YouTube 16:9 preview" width="1442" height="932" style="display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2A3147;box-shadow:0 30px 80px rgba(0,0,0,.5)"></button></div>
+    <div class="float-wrap"><div class="tilt3d"><button type="button" class="shot hero-shot" id="heroShot" data-full="img/looks-v4.webp" aria-label="Enlarge screenshot: the Look tab"><img src="img/looks-v4.webp" alt="Releasy editor on the Look tab: a grid of looks, an Instagram Reels preview with the cover art selected and its properties on the right" width="1442" height="932" style="display:block;width:100%;height:auto"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button></div></div>
   </div>
 </div>
 
@@ -185,7 +192,7 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
     <div class="u6">See it in action</div>
     <h2 class="u7 one">From first snippet to final export.</h2>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:28px"><figure class="u8"><button type="button" class="shot" data-full="img/editor-v3.webp" aria-label="Enlarge screenshot: Check every format"><img src="img/editor-v3.webp" alt="Releasy editor with a vertical Instagram Reels preview, the player and the snippet waveform" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Check every format</h3><p class="u1">Switch between YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and more while you work, and pick your snippets right on the waveform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/lyrics-v2.webp" aria-label="Enlarge screenshot: Time your lyrics"><img src="img/lyrics-v2.webp" alt="Releasy Lyrics view with timed lines on the left and a live preview on the right" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Time your lyrics</h3><p class="u1">Paste your lyrics, stamp each line while the song plays, and watch them appear in the preview.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/planner.webp" aria-label="Enlarge screenshot: Plan the whole rollout"><img src="img/planner.webp" alt="Releasy Release Planner with a dated post schedule, captions and platform tags" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Plan the whole rollout</h3><p class="u1">A day-by-day schedule counted back from your release date, with post copy for every platform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/export-v2.webp" aria-label="Enlarge screenshot: Export everything in one go"><img src="img/export-v2.webp" alt="Releasy Export package window with snippets, formats, on-video options and file names" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Export everything in one go</h3><p class="u1">Choose your snippets, formats and what shows on the video, and render the whole package at once.</p></figcaption></figure></div>
+  <div style="display:flex;flex-wrap:wrap;gap:28px"><figure class="u8"><button type="button" class="shot" data-full="img/editor-v4.webp" aria-label="Enlarge screenshot: Check every format"><img src="img/editor-v4.webp" alt="Releasy editor with your track and cover art loaded, an Instagram Reels preview with the title selected, the player and the snippet waveform" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Check every format</h3><p class="u1">Switch between YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and more while you work, and pick your snippets right on the waveform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/lyrics-v4.webp" aria-label="Enlarge screenshot: Time your lyrics"><img src="img/lyrics-v4.webp" alt="Releasy Lyrics view with timed lines on the left and a live 16:9 preview on the right" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Time your lyrics</h3><p class="u1">Paste your lyrics, stamp each line while the song plays, and watch them appear in the preview.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/planner-v4.webp" aria-label="Enlarge screenshot: Plan the whole rollout"><img src="img/planner-v4.webp" alt="Releasy Release Planner with a dated post schedule, captions and platform tags" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Plan the whole rollout</h3><p class="u1">A day-by-day schedule counted back from your release date, with post copy for every platform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/export-v4.webp" aria-label="Enlarge screenshot: Export everything in one go"><img src="img/export-v4.webp" alt="Releasy Export package window with snippets, formats, on-video options and file names" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Export everything in one go</h3><p class="u1">Choose your snippets, formats and what shows on the video, and render the whole package at once.</p></figcaption></figure></div>
 </div>
 
 <!-- FEATURES -->
@@ -277,17 +284,17 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
 </div>
 <script>
 (function(){
-var IMG={editor:"/releasy/img/editor-v3.webp",light:"/releasy/img/looks-v2.webp",oled:"/releasy/img/tour-oled.webp",sunset:"/releasy/img/tour-look-v3.webp",lyrics:"/releasy/img/lyrics-v2.webp",planner2:"/releasy/img/planner-v3.webp",export:"/releasy/img/export-v2.webp"};
+var IMG={editor:"/releasy/img/editor-v4.webp",light:"/releasy/img/looks-v4.webp",oled:"/releasy/img/tour-oled-v4.webp",sunset:"/releasy/img/tour-look-v4.webp",lyrics:"/releasy/img/lyrics-v4.webp",planner2:"/releasy/img/planner-v4.webp",export:"/releasy/img/export-v4.webp"};
 var IW=1442,IH=932,DUR=3700;
 var S=[
- {img:'editor',n:'Step 1',t:'Add your track',d:'A WAV, MP3, FLAC or M4A plus your cover art. Your music stays on your computer.',v:{x:190,y:300,s:1.5},h:[[38,232,324,60],[38,435,324,60]]},
- {img:'editor',n:'Step 2',t:'Pick your moments',d:'Choose snippets right on the waveform.',v:{x:900,y:760,s:1.5},h:[[404,727,1000,96]]},
- {img:'light',n:'Step 3',t:'Choose a look',d:'Pick from a whole set of looks and watch the preview update.',v:{x:200,y:550,s:1.4},h:[[38,279,322,545]]},
- {img:'oled',n:'Step 4',t:'Switch formats',d:'YouTube, Shorts, Reels, the feed, TikTok or Spotify Canvas. Same track, right size.',v:{x:600,y:380,s:1.4},h:[[432,155,232,34],[793,204,222,362]]},
- {img:'sunset',n:'Step 5',t:'Match your mood',d:'Dark, light, OLED or a colour theme of your own.',v:{x:1000,y:300,s:1.5},h:[[695,99,213,40],[917,101,90,36]]},
- {img:'lyrics',n:'Step 6',t:'Time your lyrics',d:'Stamp the lines while the song plays.',v:{x:720,y:508,s:1.1},h:[[82,653,575,112],[733,268,625,351]]},
- {img:'planner2',n:'Step 7',t:'Plan the rollout',d:'Posts, captions and hashtags, day by day.',v:{x:720,y:600,s:1.3},h:[[232,560,968,150]]},
- {img:'export',n:'Step 8',t:'Export everything',d:'Every format in one package, ready to post.',v:{x:716,y:330,s:1.35},h:[[362,234,718,160]]}
+ {img:'editor',n:'Step 1',t:'Add your track',d:'A WAV, MP3, FLAC or M4A plus your cover art. Your music stays on your computer.',v:{x:200,y:370,s:1.5},h:[[39,243,320,54],[39,451,320,54]]},
+ {img:'editor',n:'Step 2',t:'Pick your moments',d:'Choose snippets right on the waveform.',v:{x:746,y:760,s:1.5},h:[[403,737,686,96]]},
+ {img:'light',n:'Step 3',t:'Choose a look',d:'Pick from a whole set of looks and watch the preview update.',v:{x:200,y:560,s:1.4},h:[[39,290,320,553]]},
+ {img:'oled',n:'Step 4',t:'Switch formats',d:'YouTube, Shorts, Reels, the feed, TikTok or Spotify Canvas. Same track, right size.',v:{x:670,y:380,s:1.4},h:[[390,155,564,29],[633,201,226,401]]},
+ {img:'sunset',n:'Step 5',t:'Match your mood',d:'Dark, light, OLED or a colour theme of your own.',v:{x:470,y:300,s:1.5},h:[[294,99,211,36],[518,101,123,33]]},
+ {img:'lyrics',n:'Step 6',t:'Time your lyrics',d:'Stamp the lines while the song plays.',v:{x:720,y:508,s:1.1},h:[[82,472,585,200],[733,267,625,351]]},
+ {img:'planner2',n:'Step 7',t:'Plan the rollout',d:'Posts, captions and hashtags, day by day.',v:{x:716,y:600,s:1.3},h:[[231,560,970,149]]},
+ {img:'export',n:'Step 8',t:'Export everything',d:'Every format in one package, ready to post.',v:{x:716,y:440,s:1.35},h:[[728,320,352,319]]}
 ];
 var WIDE={x:IW/2,y:IH/2,s:1};
 var stage=document.getElementById('taStage'),layers=document.getElementById('taLayers'),hls=document.getElementById('taHls');
@@ -495,6 +502,37 @@ t=reduce?DUR-200:0;size();update();
     history.replaceState(null,'','#'+id);
     if(id!=='top'){el.classList.remove('hl-target');void el.offsetWidth;el.classList.add('hl-target');clearTimeout(t);t=setTimeout(function(){el.classList.remove('hl-target')},1700);}
   });
+})();
+</script>
+<script>
+/* Hero screenshot: tilts loosely towards the mouse (anywhere on the page) and the glare slides across it the other way.
+   Without a mouse it drifts slowly on its own. Off with reduced motion. */
+(function(){
+  var el=document.getElementById('heroShot');if(!el)return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var tx=0,ty=0,x=0,y=0,lastMove=-1e9,vis=true,raf=0;
+  addEventListener('pointermove',function(e){
+    if(e.pointerType==='touch')return;
+    var r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    tx=Math.max(-1,Math.min(1,(e.clientX-cx)/(innerWidth*0.55)));
+    ty=Math.max(-1,Math.min(1,(e.clientY-cy)/(innerHeight*0.55)));
+    lastMove=performance.now();wake();
+  },{passive:true});
+  document.addEventListener('mouseleave',function(){tx=0;ty=0;});
+  function step(t){
+    raf=0;if(!vis)return;
+    var idle=t-lastMove>2500;
+    var gx=idle?Math.sin(t/2600)*0.55:tx,gy=idle?Math.sin(t/3700)*0.35:ty;
+    x+=(gx-x)*0.045;y+=(gy-y)*0.045;
+    el.style.setProperty('--ry',(x*6).toFixed(3)+'deg');
+    el.style.setProperty('--rx',(-y*4.5).toFixed(3)+'deg');
+    el.style.setProperty('--gx',(50-x*42).toFixed(2)+'%');
+    el.style.setProperty('--gy',(50-y*42).toFixed(2)+'%');
+    wake();
+  }
+  function wake(){if(!raf&&vis)raf=requestAnimationFrame(step);}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;wake();}).observe(el);
+  wake();
 })();
 </script>
 <dialog id="lb" aria-label="Screenshot"><img id="lbImg" alt=""></dialog>
