@@ -1,8 +1,8 @@
 # Website media: screenshots and videos
 
-Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (38 in total).
+Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (36 in total).
 
-The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 38) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project, the same as the YouTube clip (number 12): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 13 is the plain cover file (the input); 14 to 18 are the same 8 seconds of that project in each format, playing in step on the page.
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 36) are placeholder lines, not the real lyrics. The diagram (numbers 11 to 16) uses one project, the same as the YouTube clip (number 10): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 11 is the plain cover file (the input); 12 to 16 are the same 8 seconds of that project in each format, playing in step on the page.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -38,21 +38,19 @@ Videos are silent MP4 (H.264). Each video has a poster picture with the same nam
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
 | 8 | `media/sc-reels.mp4` + `.webp` | 9:16 (540 × 960) | 9:16 clip (Shorts, Reels, TikTok) |
-| 9 | `media/sc-igfeed.mp4` + `.webp` | 4:5 (540 × 676) | 4:5 Instagram feed clip |
-| 10 | `media/sc-canvas.mp4` + `.webp` | 9:16 (540 × 960) | Spotify Canvas clip |
-| 11 | `media/sc-custom.mp4` + `.webp` | 1:1 (540 × 540) | Custom size clip |
-| 12 | `media/sc-yt.mp4` + `.webp` | 16:9 (960 × 540) | "And the full song for YouTube" |
+| 9 | `media/sc-canvas.mp4` + `.webp` | 9:16 (540 × 960) | Spotify Canvas clip |
+| 10 | `media/sc-yt.mp4` + `.webp` | 16:9 (960 × 540) | 16:9 YouTube clip, beside the two 9:16 clips |
 
 ### One track in, a whole release package out
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram |
-| 14 | `media/fmt-yt.mp4` + `.webp` | 16:9 (960 × 540) | 16:9 YouTube |
-| 15 | `media/fmt-reels.mp4` + `.webp` | 9:16 (360 × 640) | 9:16 Shorts, Reels, TikTok |
-| 16 | `media/fmt-igfeed.mp4` + `.webp` | 4:5 (432 × 540) | 4:5 IG feed |
-| 17 | `media/fmt-canvas.mp4` + `.webp` | 9:16 (360 × 640) | Canvas |
-| 18 | `media/fmt-custom.mp4` + `.webp` | 1:1 (540 × 540) | Custom |
+| 11 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram |
+| 12 | `media/fmt-yt.mp4` + `.webp` | 16:9 (960 × 540) | 16:9 YouTube |
+| 13 | `media/fmt-reels.mp4` + `.webp` | 9:16 (360 × 640) | 9:16 Shorts, Reels, TikTok |
+| 14 | `media/fmt-igfeed.mp4` + `.webp` | 4:5 (432 × 540) | 4:5 IG feed |
+| 15 | `media/fmt-canvas.mp4` + `.webp` | 9:16 (360 × 640) | Canvas |
+| 16 | `media/fmt-custom.mp4` + `.webp` | 1:1 (540 × 540) | Custom |
 
 ### Pick a look (the look switcher)
 
@@ -60,14 +58,14 @@ Each picture shows twice: big on the left and as a button. 9:16, 540 × 960. The
 
 | # | File | Look |
 |---|------|------|
-| 19 | `media/look-0.webp` | Night drive |
-| 20 | `media/look-12.webp` | Hyperdrive |
-| 21 | `media/look-4.webp` | Sparkle grid |
-| 22 | `media/look-9.webp` | Royal |
-| 23 | `media/look-8.webp` | Neon outline |
-| 24 | `media/look-1.webp` | Jewel case |
-| 25 | `media/look-5.webp` | Heartbeat |
-| 26 | `media/look-15.webp` | Sunset CD |
+| 17 | `media/look-0.webp` | Night drive |
+| 18 | `media/look-12.webp` | Hyperdrive |
+| 19 | `media/look-4.webp` | Sparkle grid |
+| 20 | `media/look-9.webp` | Royal |
+| 21 | `media/look-8.webp` | Neon outline |
+| 22 | `media/look-1.webp` | Jewel case |
+| 23 | `media/look-5.webp` | Heartbeat |
+| 24 | `media/look-15.webp` | Sunset CD |
 
 ### Ten ways to frame your cover
 
@@ -77,28 +75,28 @@ Frames, in order (files `media/fs-rose-<name>.webp` and `media/fs-dkw2-<name>.we
 
 | # | File | What |
 |---|------|------|
-| 27 | `media/fs-rose-*.webp` (18 files) | Rose At Twilight in each frame |
-| 28 | `media/fs-dkw2-*.webp` (18 files) | Don't Know Where (alt cover) in each frame |
-| 29 | `media/fsbg-rose.mp4` + `.webp` | Background loop, pink and plum, 8 s |
-| 30 | `media/fsbg-dkw2.mp4` + `.webp` | Background loop, teal, 8 s |
+| 25 | `media/fs-rose-*.webp` (18 files) | Rose At Twilight in each frame |
+| 26 | `media/fs-dkw2-*.webp` (18 files) | Don't Know Where (alt cover) in each frame |
+| 27 | `media/fsbg-rose.mp4` + `.webp` | Background loop, pink and plum, 8 s |
+| 28 | `media/fsbg-dkw2.mp4` + `.webp` | Background loop, teal, 8 s |
 
 ### Backgrounds and stickers
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 31 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
-| 32 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
-| 33 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
-| 34 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
-| 35 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
-| 36 | `media/bg-waves.mp4` + `.webp` | square | Waves |
-| 37 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
+| 29 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
+| 30 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
+| 31 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
+| 32 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
+| 33 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
+| 34 | `media/bg-waves.mp4` + `.webp` | square | Waves |
+| 35 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
 
 ### Lyrics
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 38 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
+| 36 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
 
 ## Making the smaller screenshot copies
 
