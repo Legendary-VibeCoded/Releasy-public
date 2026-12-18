@@ -2,7 +2,7 @@
 
 Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (45 in total).
 
-The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) still uses the older Afterglow sample on purpose: it shows one input turning into every output.
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project: *A Real Good Time* in the Shrink-wrapped look (plastic wrap 5, square cover, case stickers). Number 13 is the plain cover file (the input), and 14 to 18 are that same project rendered in each format.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
