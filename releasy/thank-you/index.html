@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <title>Thank you | Releasy</title>
 <meta name="description" content="Thank you for buying Releasy.">
 <link rel="canonical" href="https://legendaryhq.net/releasy/thank-you/">
@@ -13,67 +13,70 @@
 <link rel="apple-touch-icon" href="/releasy/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
-<style>body{margin:0;background:#0C0E14}a{text-decoration:none}
-a:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
-.page{background:#0C0E14;color:#EEF0F6;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.65;min-height:100vh}
+<style>
+:root{--bg:#0C0E14;--bg2:#11141F;--card:#151926;--hover:#1C2233;--hover2:#1E2436;--line:#2A3147;--fg:#EEF0F6;--fgs:#FFFFFF;--mut:#A9B0C3;--mut2:#7F879C;--mut3:#C3C9DA;--mut4:#4A5165;--acc:#3F5BF0;--acch:#4D69FF;--acc2:#8FA2FF;--acc3:#B7C3FF;--gold:#FFD35C;--betabg:#1b1810;--betaline:#4a3f1c;--phfg:#FFD479;--phbg:#3A2F12;--shadow:rgba(0,0,0,.5);color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F6F7FB;--bg2:#ECEEF5;--card:#FFFFFF;--hover:#E8EBF4;--hover2:#E3E7F2;--line:#D7DCE8;--fg:#141824;--fgs:#05070C;--mut:#4A5266;--mut2:#687086;--mut3:#323949;--mut4:#9AA1B2;--acc:#3F5BF0;--acch:#3550DD;--acc2:#3550DD;--acc3:#2A44C7;--gold:#8A5A00;--betabg:#FFF5D6;--betaline:#E8CF85;--phfg:#7A5200;--phbg:#FFEBB0;--shadow:rgba(30,40,80,.18);color-scheme:light}}
+body{margin:0;background:var(--bg)}a{text-decoration:none}
+a:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.page{background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.65;min-height:100vh}
 .wrap{max-width:860px;margin:0 auto;padding:0 24px;box-sizing:border-box}
 .top{max-width:1200px;margin:0 auto;padding:22px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;color:#EEF0F6;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px}
-.nav{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;font-size:15px}.nav a{color:#A9B0C3}.nav a:hover,.nav a.on{color:#FFFFFF}.nav a.navdl{color:#EEF0F6;border:1px solid #3F5BF0;border-radius:8px;padding:5px 14px;font-weight:500}.nav a.navdl:hover{background:#3F5BF0}
+.brand{display:flex;align-items:center;gap:12px;color:var(--fg);font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px}
+.nav{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;font-size:15px}.nav a{color:var(--mut)}.nav a:hover,.nav a.on{color:var(--fgs)}.nav a.navdl{color:var(--fg);border:1px solid var(--acc);border-radius:8px;padding:5px 14px;font-weight:500}.nav a.navdl:hover{background:var(--acc)}
 h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,5vw,44px);line-height:1.1;letter-spacing:-.015em;margin:40px 0 8px;text-wrap:balance}
-h2{font-family:'Space Grotesk',sans-serif;font-size:22px;margin:38px 0 8px;color:#EEF0F6}
-p,li{color:#A9B0C3}p{margin:0 0 14px}ul{padding-left:22px;margin:0 0 14px;display:flex;flex-direction:column;gap:6px}
-b,strong{color:#EEF0F6;font-weight:600}
-.lead{font-size:18px;color:#A9B0C3}.meta{font-size:14px;color:#7F879C;margin:0 0 28px}
-.card{background:#151926;border:1px solid #2A3147;border-radius:14px;padding:22px 24px;margin:0 0 18px}
+h2{font-family:'Space Grotesk',sans-serif;font-size:22px;margin:38px 0 8px;color:var(--fg)}
+p,li{color:var(--mut)}p{margin:0 0 14px}ul{padding-left:22px;margin:0 0 14px;display:flex;flex-direction:column;gap:6px}
+b,strong{color:var(--fg);font-weight:600}
+.lead{font-size:18px;color:var(--mut)}.meta{font-size:14px;color:var(--mut2);margin:0 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin:0 0 18px}
 .card p:last-child{margin:0}
 p[id]{scroll-margin-top:max(24px,calc(50vh - 100px))}
 @keyframes tgt{0%,35%{background:rgba(143,162,255,.42);box-shadow:0 0 0 10px rgba(143,162,255,.42)}100%{background:rgba(143,162,255,0);box-shadow:0 0 0 10px rgba(143,162,255,0)}}
 p[id]:target{border-radius:6px;animation:tgt 3s ease-out}
 @media (prefers-reduced-motion:reduce){p[id]:target{animation:none;background:rgba(143,162,255,.34);box-shadow:0 0 0 10px rgba(143,162,255,.34)}}
-.brand-ver{font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:.7em;letter-spacing:0;color:#98A0AF;opacity:.55;align-self:center;margin-left:-6px;position:relative;top:2px}
-.dl{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 30px;border-radius:12px;background:#3F5BF0;color:#fff;font-weight:600;font-size:18px;transition:background-color .2s}.dl:hover{background:#4D69FF}
+.brand-ver{font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:.7em;letter-spacing:0;color:var(--mut2);opacity:.55;align-self:center;margin-left:-6px;position:relative;top:2px}
+.dl{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 30px;border-radius:12px;background:var(--acc);color:#fff;font-weight:600;font-size:18px;transition:background-color .2s}.dl:hover{background:var(--acch)}
 .dl svg{width:20px;height:20px}
 .wrap.wide{max-width:1200px}
 .doc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;align-items:start}
 .toc{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;padding:4px 0;font-size:14px}
-.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7F879C;margin:0 0 10px;font-weight:600}
-.toc a{display:block;color:#A9B0C3;padding:5px 10px;border-left:2px solid #2A3147;line-height:1.35}
-.toc a:hover{color:#fff}.toc a.on{color:#fff;border-left-color:#8FA2FF;background:rgba(143,162,255,.08)}
+.toc b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);margin:0 0 10px;font-weight:600}
+.toc a{display:block;color:var(--mut);padding:5px 10px;border-left:2px solid var(--line);line-height:1.35}
+.toc a:hover{color:var(--fgs)}.toc a.on{color:var(--fgs);border-left-color:var(--acc2);background:rgba(143,162,255,.08)}
 .docbody{max-width:760px;min-width:0}
 .docbody section{scroll-margin-top:24px;padding-top:8px;margin-bottom:40px}
 .docbody h2{margin:0 0 12px;font-size:28px;padding-top:8px}
-.docbody h4{font-family:'Space Grotesk',sans-serif;font-size:17px;color:#EEF0F6;margin:26px 0 8px}
-.docbody ol{padding-left:22px;margin:0 0 14px;display:flex;flex-direction:column;gap:6px;color:#A9B0C3}
+.docbody h4{font-family:'Space Grotesk',sans-serif;font-size:17px;color:var(--fg);margin:26px 0 8px}
+.docbody ol{padding-left:22px;margin:0 0 14px;display:flex;flex-direction:column;gap:6px;color:var(--mut)}
 .docbody ul ul,.docbody ol ul,.docbody ul ol{margin:6px 0 0}
-.docbody kbd{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:#1C2233;border:1px solid #2A3147;border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:#EEF0F6;white-space:nowrap}
-.docbody i{color:#C9CFDF}
-.hlp-tbl{overflow-x:auto;margin:0 0 16px;border:1px solid #2A3147;border-radius:10px}
+.docbody kbd{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:var(--hover);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--fg);white-space:nowrap}
+.docbody i{color:var(--mut3)}
+.hlp-tbl{overflow-x:auto;margin:0 0 16px;border:1px solid var(--line);border-radius:10px}
 .hlp-tbl table{border-collapse:collapse;width:100%;font-size:14.5px}
-.hlp-tbl th,.hlp-tbl td{text-align:left;padding:9px 14px;border-bottom:1px solid #2A3147;vertical-align:top;color:#A9B0C3}
-.hlp-tbl th{color:#EEF0F6;background:#151926;font-weight:600}.hlp-tbl tr:last-child td{border-bottom:0}
-@media (max-width:860px){.doc{grid-template-columns:minmax(0,1fr);gap:20px}.toc{position:static;max-height:none;border:1px solid #2A3147;border-radius:12px;padding:14px 16px;background:#151926}.toc nav{display:flex;flex-wrap:wrap;gap:4px 14px}.toc a{border:0;padding:2px 0}.toc a.on{background:none}}
-a.l{color:#8FA2FF}a.l:hover{text-decoration:underline}
-.ph{background:#3a2f12;color:#ffd479;border-radius:4px;padding:0 5px;font-weight:600}
-.foot{max-width:1200px;margin:64px auto 0;padding:28px 24px 56px;box-sizing:border-box;border-top:1px solid #2A3147;color:#7F879C;font-size:14px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+.hlp-tbl th,.hlp-tbl td{text-align:left;padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--mut)}
+.hlp-tbl th{color:var(--fg);background:var(--card);font-weight:600}.hlp-tbl tr:last-child td{border-bottom:0}
+@media (max-width:860px){.doc{grid-template-columns:minmax(0,1fr);gap:20px}.toc{position:static;max-height:none;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}.toc nav{display:flex;flex-wrap:wrap;gap:4px 14px}.toc a{border:0;padding:2px 0}.toc a.on{background:none}}
+a.l{color:var(--acc2)}a.l:hover{text-decoration:underline}
+.ph{background:var(--phbg);color:var(--phfg);border-radius:4px;padding:0 5px;font-weight:600}
+.foot{max-width:1200px;margin:64px auto 0;padding:28px 24px 56px;box-sizing:border-box;border-top:1px solid var(--line);color:var(--mut2);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 .legal{max-width:1200px;margin:-40px auto 0;padding:0 24px 28px;box-sizing:border-box;display:flex;justify-content:flex-end}
 .lp{position:relative}
-.lp>button{all:unset;cursor:pointer;font-size:11px;color:#4A5165;padding:2px 4px;border-radius:4px}
-.lp>button:hover,.lp>button:focus-visible,.lp>button[aria-expanded=true]{color:#8A92A8}
-.lp>button:focus-visible{outline:2px solid #8FA2FF;outline-offset:2px}
-.lp .pane{display:none;position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,86vw);background:#151926;border:1px solid #2A3147;border-radius:12px;padding:16px 18px;box-shadow:0 12px 36px rgba(0,0,0,.5);font-size:13px;line-height:1.55;color:#A9B0C3;z-index:5;text-align:left}
+.lp>button{all:unset;cursor:pointer;font-size:11px;color:var(--mut4);padding:2px 4px;border-radius:4px}
+.lp>button:hover,.lp>button:focus-visible,.lp>button[aria-expanded=true]{color:var(--mut2)}
+.lp>button:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.lp .pane{display:none;position:absolute;right:0;bottom:calc(100% + 8px);width:min(340px,86vw);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:0 12px 36px rgba(0,0,0,.5);font-size:13px;line-height:1.55;color:var(--mut);z-index:5;text-align:left}
 .lp:hover .pane,.lp:focus-within .pane,.lp.open .pane{display:block}
-.lp .pane b{color:#EEF0F6}.lp .pane div+div{margin-top:6px}
-.foot a{color:#A9B0C3}.foot a:hover{color:#FFFFFF}.foot .links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.lp .pane b{color:var(--fg)}.lp .pane div+div{margin-top:6px}
+.foot a{color:var(--mut)}.foot a:hover{color:var(--fgs)}.foot .links{display:flex;flex-wrap:wrap;gap:6px 18px}
 .lg{position:relative;display:inline-block;width:34px;height:34px;clip-path:circle(45.8% at 50% 50%);overflow:hidden;line-height:0;flex:none}
 .lg::after{content:"";position:absolute;top:-30%;bottom:-30%;left:0;width:34%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.08) 15%,rgba(255,255,255,.35) 32%,rgba(255,255,255,.9) 50%,rgba(255,255,255,.35) 68%,rgba(255,255,255,.08) 85%,rgba(255,255,255,0) 100%);transform:translateX(-180%) skewX(0deg);animation:lgs 10s linear .8s infinite;opacity:.6;pointer-events:none}
 @keyframes lgs{0%{transform:translateX(-180%) skewX(0deg)}5.4%,100%{transform:translateX(420%) skewX(0deg)}}
 @media (prefers-reduced-motion:reduce){.lg::after{animation:none;opacity:0}}
 html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#toTop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid #2A3147;background:rgba(21,25,38,.88);color:#A9B0C3;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s,background-color .2s,color .2s;z-index:50}
+#toTop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(21,25,38,.88);color:var(--mut);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s,background-color .2s,color .2s;z-index:50}
 #toTop.show{opacity:.85;visibility:visible;transform:none}
-#toTop:hover{opacity:1;background:#1E2436;color:#fff}
-#toTop:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
+#toTop:hover{opacity:1;background:var(--hover2);color:var(--fgs)}
+#toTop:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
 #toTop svg{width:18px;height:18px}
 @media (prefers-reduced-motion:reduce){#toTop{transition:none}}
 
@@ -88,11 +91,11 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-b
 </head>
 <body>
 <div class="page">
-<div class="top"><a class="brand" href="/releasy/"><span class="lg"><img src="/releasy/icons/logo-96.png" width="34" height="34" alt="Releasy logo" style="display:block"></span>Releasy<span class="brand-ver">v1.3.0</span></a><nav class="nav"><a href="/releasy/#features">Features</a><a href="/releasy/#how">How it works</a><a href="/releasy/#pricing">Pricing</a><a href="/releasy/#safety">Windows warning?</a><a href="/releasy/#faq">FAQ</a><a href="/releasy/documentation/">Documentation</a><a href="/releasy/download/" class=navdl>Download</a></nav></div>
+<div class="top"><a class="brand" href="/releasy/"><span class="lg"><img src="/releasy/icons/logo-96.png" width="34" height="34" alt="Releasy logo" style="display:block"></span>Releasy<span class="brand-ver">v1.3.0</span></a><nav class="nav"><a href="/releasy/#features">Features</a><a href="/releasy/#how">How it works</a><a href="/releasy/#pricing">Pricing</a><a href="/releasy/#safety">Windows warning?</a><a href="/releasy/#faq">FAQ</a><a href="/releasy/changelog/">What&rsquo;s new</a><a href="/releasy/documentation/">Documentation</a><a href="/releasy/download/" class=navdl>Download</a></nav></div>
 <main class="wrap">
 <h1>Thank you</h1>
 <p class="lead">Your payment went through. Your license key is on its way.</p>
-<p style="font-size:14px;color:#FFD35C;margin:0 0 16px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</p>
+<p style="font-size:14px;color:var(--gold);margin:0 0 16px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</p>
 <div class="card">
 <p><b>1. Check your email.</b> Your key comes from support@legendaryhq.net, usually within a minute. If you do not see it, look in your spam folder.</p>
 <p><b>2. Install Releasy.</b> <a class="l" href="https://github.com/Legendary-VibeCoded/Releasy-public/releases/download/v1.3.0/Releasy_1.3.0_x64-setup.exe" rel="noopener">Download the installer</a> for Windows 10 or 11. If Windows or your browser shows a security warning, <a class="l" href="/releasy/download/">see what to do</a>.</p>
@@ -100,7 +103,7 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-b
 </div>
 <p>No email after 15 minutes? <a class="l" href="/releasy/contact/">Contact me</a> and include the email address you bought with. Paddle also sends you a receipt, which has the link for refunds.</p>
 </main>
-<div class="foot"><div>&copy; Legendary Soft &middot; IJsselstein, the Netherlands</div><div class="links"><a href="/releasy/download/">Download</a><a href="/releasy/documentation/">Documentation</a><a href="/releasy/privacy/">Privacy policy</a><a href="/releasy/terms/">Terms</a><a href="/releasy/refunds/">Refund policy</a><a href="/releasy/contact/">Contact</a></div></div>
+<div class="foot"><div>&copy; Legendary Soft &middot; IJsselstein, the Netherlands</div><div class="links"><a href="/releasy/download/">Download</a><a href="/releasy/documentation/">Documentation</a><a href="/releasy/changelog/">Changelog</a><a href="/releasy/privacy/">Privacy policy</a><a href="/releasy/terms/">Terms</a><a href="/releasy/refunds/">Refund policy</a><a href="/releasy/contact/">Contact</a></div></div>
 <div class="legal"><div class="lp" id="lp"><button type="button" aria-expanded="false" aria-controls="lpane">Legal details</button><div class="pane" id="lpane" role="note"><div><b>Legendary Tunes</b></div><div><b>Address:</b> Hoepelmaker 11, 3401 TH IJsselstein, The Netherlands</div><div><b>KVK number:</b> 74813455</div><div><b>VAT ID (BTW-id):</b> NL002337562B54</div></div></div></div>
 <script>(function(){var lp=document.getElementById('lp'),b=lp.querySelector('button');b.addEventListener('click',function(){var o=lp.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.addEventListener('click',function(e){if(!lp.contains(e.target)){lp.classList.remove('open');b.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',function(e){if(e.key==='Escape'){lp.classList.remove('open');b.setAttribute('aria-expanded','false');b.blur()}});})();</script>
 </div>
@@ -114,7 +117,7 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-b
 })();
 </script>
 <a id="piKey" aria-hidden="true" tabindex="-1" data-to="/releasy/praetorian/">&pi;</a>
-<style>#piKey{position:fixed;left:calc(max(2px,env(safe-area-inset-left,0px)) - 8px);bottom:calc(max(2px,env(safe-area-inset-bottom,0px)) - 8px);z-index:0;font:18px/1 Georgia,'Times New Roman',serif;color:rgba(255,255,255,0);padding:8px;cursor:default;text-decoration:none;user-select:none;-webkit-user-select:none}#piKey:hover{color:#fff}</style>
+<style>#piKey{position:fixed;left:calc(max(2px,env(safe-area-inset-left,0px)) - 8px);bottom:calc(max(2px,env(safe-area-inset-bottom,0px)) - 8px);z-index:0;font:18px/1 Georgia,'Times New Roman',serif;color:rgba(255,255,255,0);padding:8px;cursor:default;text-decoration:none;user-select:none;-webkit-user-select:none}#piKey:hover{color:var(--fgs)}</style>
 <script>(function(){var a=document.getElementById('piKey');a.addEventListener('click',function(e){e.preventDefault();if(e.ctrlKey&&e.shiftKey){location.href=a.getAttribute('data-to');}});a.addEventListener('auxclick',function(e){e.preventDefault();});})();</script>
 </body>
 </html>

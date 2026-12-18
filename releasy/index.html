@@ -15,13 +15,16 @@
 
 
 <style>
-body{margin:0;background:#0C0E14}
+:root{--bg:#0C0E14;--bg2:#11141F;--card:#151926;--hover:#1C2233;--hover2:#1E2436;--line:#2A3147;--fg:#EEF0F6;--fgs:#FFFFFF;--mut:#A9B0C3;--mut2:#7F879C;--mut3:#C3C9DA;--mut4:#4A5165;--acc:#3F5BF0;--acch:#4D69FF;--acc2:#8FA2FF;--acc3:#B7C3FF;--gold:#FFD35C;--betabg:#1b1810;--betaline:#4a3f1c;--phfg:#FFD479;--phbg:#3A2F12;--shadow:rgba(0,0,0,.5);color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#F6F7FB;--bg2:#ECEEF5;--card:#FFFFFF;--hover:#E8EBF4;--hover2:#E3E7F2;--line:#D7DCE8;--fg:#141824;--fgs:#05070C;--mut:#4A5266;--mut2:#687086;--mut3:#323949;--mut4:#9AA1B2;--acc:#3F5BF0;--acch:#3550DD;--acc2:#3550DD;--acc3:#2A44C7;--gold:#8A5A00;--betabg:#FFF5D6;--betaline:#E8CF85;--phfg:#7A5200;--phbg:#FFEBB0;--shadow:rgba(30,40,80,.18);color-scheme:light}}
+
+body{margin:0;background:var(--bg)}
 a{text-decoration:none}
-a:focus-visible,button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
-.nav a:hover{color:#FFFFFF}
-.btn-main:hover{background:#4D69FF}
-.btn-ghost:hover{border-color:#8FA2FF}
-.faq-q:hover{background:#1C2233}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.nav a:hover{color:var(--fgs)}
+.btn-main:hover{background:var(--acch)}
+.btn-ghost:hover{border-color:var(--acc2)}
+.faq-q:hover{background:var(--hover)}
 html{scroll-behavior:smooth}
 
 
@@ -33,87 +36,87 @@ html{scroll-behavior:smooth}
 
 a,button,.btn-main,.btn-ghost{transition:background-color .2s ease,border-color .2s ease,color .2s ease,transform .2s ease,box-shadow .25s ease}
 .btn-main:hover,.btn-ghost:hover{transform:translateY(-1px)}
-.buy{background:#3F5BF0;color:#FFFFFF;border-radius:10px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid #3F5BF0;font:inherit;font-weight:600;cursor:pointer}
+.buy{background:var(--acc);color:#FFFFFF;border-radius:10px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;border:1px solid var(--acc);font:inherit;font-weight:600;cursor:pointer}
 .buy:hover,.btn-ghost:hover{transform:none}
-.buy:hover{background:#FFFFFF!important;color:#3F5BF0!important;border-color:#FFFFFF!important;box-shadow:0 0 70px 14px rgba(255,255,255,.22)}
+.buy:hover{background:#FFFFFF!important;color:var(--acc)!important;border-color:#FFFFFF!important;box-shadow:0 0 70px 14px rgba(255,255,255,.22)}
 .hl-target{position:relative}
-.hl-target::after{content:"";position:absolute;inset:40px 8px 8px;border-radius:20px;pointer-events:none;border:2px solid #8FA2FF;box-shadow:0 0 0 1px rgba(143,162,255,.35),0 0 36px rgba(143,162,255,.45),inset 0 0 36px rgba(143,162,255,.18);animation:hlglow 1.6s ease-out forwards}
+.hl-target::after{content:"";position:absolute;inset:40px 8px 8px;border-radius:20px;pointer-events:none;border:2px solid var(--acc2);box-shadow:0 0 0 1px rgba(143,162,255,.35),0 0 36px rgba(143,162,255,.45),inset 0 0 36px rgba(143,162,255,.18);animation:hlglow 1.6s ease-out forwards}
 @keyframes hlglow{0%{opacity:0;clip-path:inset(0 100% 100% 0)}25%{opacity:1;clip-path:inset(0 0 0 0)}70%{opacity:1}100%{opacity:0;clip-path:inset(0 0 0 0)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hl-target::after{animation-duration:.01s}}
-details.faq{border-bottom:1px solid #2A3147}
-details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 8px;cursor:pointer;min-height:44px;box-sizing:border-box;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;color:#EEF0F6}
+details.faq{border-bottom:1px solid var(--line)}
+details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 8px;cursor:pointer;min-height:44px;box-sizing:border-box;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:19px;color:var(--fg)}
 details.faq summary::-webkit-details-marker{display:none}
-details.faq summary::after{content:"+";font-size:26px;line-height:1;color:#8FA2FF;flex:none}
+details.faq summary::after{content:"+";font-size:26px;line-height:1;color:var(--acc2);flex:none}
 details.faq[open] summary::after{content:"\2212"}
-details.faq summary:hover{background:#1C2233}
-details.faq summary:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
-details.faq p{margin:0;padding:0 8px 22px;color:#A9B0C3;max-width:46em}
+details.faq summary:hover{background:var(--hover)}
+details.faq summary:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+details.faq p{margin:0;padding:0 8px 22px;color:var(--mut);max-width:46em}
 .float-wrap{animation:floaty 6s ease-in-out infinite;will-change:transform}
 @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(-.25deg)}}
 @media (prefers-reduced-motion:reduce){.float-wrap{animation:none}}
 /* hero screenshot: a 3D plane that tilts a little towards the mouse, with a light glare (Overlay blend, stacked three times, like Releasy's 3D sway) */
 .tilt3d{perspective:1600px}
-.hero-shot{position:relative;overflow:hidden;border-radius:14px;border:1px solid #2A3147;box-shadow:0 30px 80px rgba(0,0,0,.5);isolation:isolate;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
+.hero-shot{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.5);isolation:isolate;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));will-change:transform}
 .hero-shot,.hero-shot:hover{transition:none}
 .hero-shot:hover{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
 .hero-shot .glare{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:.55;background:linear-gradient(115deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.5) 47%,rgba(255,255,255,.85) 50%,rgba(255,255,255,.5) 53%,rgba(255,255,255,0) 62%);background-size:320% 320%;background-position:var(--gx,50%) var(--gy,50%)}
 @media (prefers-reduced-motion:reduce){.hero-shot .glare{display:none}}
 .shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;transition:transform .25s ease}
 .shot:hover{transform:translateY(-2px)}
-.shot:focus-visible{outline:2px solid #8FA2FF;outline-offset:4px}
+.shot:focus-visible{outline:2px solid var(--acc2);outline-offset:4px}
 .dc{display:grid;grid-template-rows:0fr;margin-top:calc(var(--dg,0px)*-1);font-size:12px;opacity:0;transition:grid-template-rows .3s ease .25s,margin-top .3s ease .25s,opacity .25s ease .25s}
 .dc-in{min-height:0;overflow:hidden;padding:0 4px;margin:0 -4px}
 .buy:hover ~ .dc,div:has(> .buy):hover ~ .dc,.dc:hover,.dc:focus-within,.dc:has(.dc-f:not([hidden])){grid-template-rows:1fr;margin-top:0;opacity:.5;transition-delay:0s}
 .dc:hover,.dc:focus-within,.dc:has(.dc-f:not([hidden])){opacity:.9}
 @media (hover:none){.dc{grid-template-rows:1fr;margin-top:0;opacity:.5}}
 @media (prefers-reduced-motion:reduce){.dc{transition:none}}
-.dc-t{background:none;border:0;padding:4px 0;color:#8FA2FF;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:28px}
-.dc-t:hover{color:#B7C3FF}
-.dc-t:focus-visible,.dc-i:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
+.dc-t{background:none;border:0;padding:4px 0;color:var(--acc2);font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;min-height:28px}
+.dc-t:hover{color:var(--acc3)}
+.dc-t:focus-visible,.dc-i:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
 .dc-f{display:inline-block;margin:2px 0 0 12px}
-.dc-i{width:min(200px,100%);box-sizing:border-box;background:#0C0E14;color:#EEF0F6;border:1px solid #2A3147;border-radius:8px;padding:6px 10px;font:inherit;letter-spacing:.04em;min-height:32px}
-.dc-i::placeholder{color:#7F879C;letter-spacing:0}
-.brand-ver{font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:.7em;letter-spacing:0;color:#98A0AF;opacity:.55;align-self:center;margin-left:-6px;position:relative;top:2px}
-.wl-l{font-size:14px;color:#EEF0F6;font-weight:600}
-.wl-i{width:100%;box-sizing:border-box;background:#0C0E14;color:#EEF0F6;border:1px solid #2A3147;border-radius:10px;padding:11px 14px;font:inherit;min-height:46px}
-.wl-i:focus-visible,.wl-c input:focus-visible{outline:2px solid #8FA2FF;outline-offset:2px}
-.wl-c{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:#A9B0C3;line-height:1.5}
-.wl-c input{margin-top:3px;flex:0 0 auto;width:18px;height:18px;accent-color:#3F5BF0}
+.dc-i{width:min(200px,100%);box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;letter-spacing:.04em;min-height:32px}
+.dc-i::placeholder{color:var(--mut2);letter-spacing:0}
+.brand-ver{font-family:'Space Grotesk',sans-serif;font-weight:400;font-size:.7em;letter-spacing:0;color:var(--mut2);opacity:.55;align-self:center;margin-left:-6px;position:relative;top:2px}
+.wl-l{font-size:14px;color:var(--fg);font-weight:600}
+.wl-i{width:100%;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font:inherit;min-height:46px}
+.wl-i:focus-visible,.wl-c input:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.wl-c{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mut);line-height:1.5}
+.wl-c input{margin-top:3px;flex:0 0 auto;width:18px;height:18px;accent-color:var(--acc)}
 #wlMsg.err{color:#FF8A8A}#wlMsg.ok{color:#4CC38A}
 @keyframes pfade{from{opacity:0}to{opacity:1}}
 iframe.paddle-frame{animation:pfade 1s ease both}
 dialog#lb{border:0;padding:0;background:transparent;max-width:min(96vw,1442px);max-height:96vh;cursor:zoom-out;overflow:visible}
 dialog#lb::backdrop{background:rgba(5,6,9,.88)}
-dialog#lb img{display:block;max-width:100%;max-height:92vh;margin:0 auto;border-radius:12px;border:1px solid #2A3147}
-button.buy:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
-dialog#nosale{border:1px solid #2A3147;border-radius:16px;background:#151926;color:#EEF0F6;padding:32px;max-width:min(92vw,440px);font-family:'Inter',system-ui,sans-serif;text-align:left}
+dialog#lb img{display:block;max-width:100%;max-height:92vh;margin:0 auto;border-radius:12px;border:1px solid var(--line)}
+button.buy:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+dialog#nosale{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--fg);padding:32px;max-width:min(92vw,440px);font-family:'Inter',system-ui,sans-serif;text-align:left}
 dialog#nosale::backdrop{background:rgba(5,6,9,.8)}
 dialog#nosale h2{margin:0 0 10px;font-family:'Space Grotesk',sans-serif;font-size:26px}
-dialog#nosale p{margin:0 0 22px;color:#A9B0C3;line-height:1.6}
-dialog#nosale button{background:#3F5BF0;color:#fff;border:0;border-radius:10px;min-height:44px;padding:0 26px;font:inherit;font-weight:600;cursor:pointer}
-dialog#nosale button:hover{background:#4D69FF}
-dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
+dialog#nosale p{margin:0 0 22px;color:var(--mut);line-height:1.6}
+dialog#nosale button{background:var(--acc);color:#fff;border:0;border-radius:10px;min-height:44px;padding:0 26px;font:inherit;font-weight:600;cursor:pointer}
+dialog#nosale button:hover{background:var(--acch)}
+dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
 .lg{position:relative;display:inline-block;width:34px;height:34px;clip-path:circle(45.8% at 50% 50%);overflow:hidden;line-height:0;flex:none}
 .lg::after{content:"";position:absolute;top:-30%;bottom:-30%;left:0;width:34%;background:linear-gradient(100deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.08) 15%,rgba(255,255,255,.35) 32%,rgba(255,255,255,.9) 50%,rgba(255,255,255,.35) 68%,rgba(255,255,255,.08) 85%,rgba(255,255,255,0) 100%);transform:translateX(-180%) skewX(0deg);animation:lgs 10s linear .8s infinite;opacity:.6;pointer-events:none}
 @keyframes lgs{0%{transform:translateX(-180%) skewX(0deg)}5.4%,100%{transform:translateX(420%) skewX(0deg)}}
 @media (prefers-reduced-motion:reduce){.lg::after{animation:none;opacity:0}}
-.betan{font-size:13px;line-height:1.5;color:#FFD35C;background:#1b1810;border:1px solid #4a3f1c;border-radius:10px;padding:8px 12px;max-width:460px}
+.betan{font-size:13px;line-height:1.5;color:var(--gold);background:var(--betabg);border:1px solid var(--betaline);border-radius:10px;padding:8px 12px;max-width:460px}
 .betan b{font-weight:700}
-.u1{margin:0;color:#A9B0C3}
+.u1{margin:0;color:var(--mut)}
 .u2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:21px}
-.u3{flex:1 1 340px;min-width:0;background:#151926;border:1px solid #2A3147;border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px}
-.u4{color:#EEF0F6}
+.u3{flex:1 1 340px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.u4{color:var(--fg)}
 .u5{display:block}
-.u6{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8FA2FF;font-weight:600;margin-bottom:12px}
+.u6{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin-bottom:12px}
 .u7{margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
 .u8{flex:1 1 440px;min-width:0;margin:0;display:flex;flex-direction:column;gap:14px}
-.u9{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2A3147}
+.u9{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
 .u10{margin:0 0 4px;font-family:'Space Grotesk',sans-serif;font-size:21px}
-.u11{flex:1 1 240px;min-width:0;border-top:2px solid #3F5BF0;padding-top:18px}
-.u12{font-family:'Space Grotesk',sans-serif;font-size:14px;color:#8FA2FF;font-weight:600;margin-bottom:6px}
+.u11{flex:1 1 240px;min-width:0;border-top:2px solid var(--acc);padding-top:18px}
+.u12{font-family:'Space Grotesk',sans-serif;font-size:14px;color:var(--acc2);font-weight:600;margin-bottom:6px}
 .u13{margin:0 0 6px;font-family:'Space Grotesk',sans-serif;font-size:20px}
-.u14{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8FA2FF;font-weight:600}
-.u15{font-size:14px;color:#A9B0C3}
+.u14{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600}
+.u15{font-size:14px;color:var(--mut)}
 .u16{max-width:1200px;margin:0 auto;padding:96px 24px 40px;box-sizing:border-box}
 .u17{max-width:1200px;margin:0 auto;padding:96px 24px 0;box-sizing:border-box}
 .u18{max-width:640px;margin-bottom:40px}
@@ -121,37 +124,136 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
 .one{white-space:nowrap}
 @media(max-width:760px){.one{white-space:normal}}
 @media(min-width:1040px){.one2{white-space:nowrap}}
-.u19{margin:0;color:#A9B0C3;font-size:18px}
+.u19{margin:0;color:var(--mut);font-size:18px}
 .u20{display:flex;flex-wrap:wrap;gap:18px}
 .u21{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:14px}
-.u22{color:#A9B0C3;font-size:14px}
+.u22{color:var(--mut);font-size:14px}
 .d-off{display:none}
 .dealOver .d-on{display:none!important}
 .dealOver .d-off{display:inline}
 .dealOver .d-off.blk{display:block}
+
+/* ---------- new sections (showcase, package, looks, cover styles, backgrounds, lyrics, compare, buy bar) ---------- */
+.kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin-bottom:12px}
+.h2{margin:0 0 14px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}
+.lead{margin:0;color:var(--mut);font-size:18px;max-width:40em}
+.sec{max-width:1200px;margin:0 auto;padding:96px 24px 0;box-sizing:border-box}
+.sec-head{margin-bottom:36px}
+.vid{display:block;width:100%;height:auto;background:#000}
+.x-show{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.x-phone{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
+.x-phone .vid,.x-phone img{height:auto;border-radius:18px;border:1px solid var(--line);aspect-ratio:9/16;object-fit:cover;box-shadow:0 18px 50px var(--shadow)}
+.x-cap{font-size:14px;color:var(--mut);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.x-cap b{color:var(--fg);font-weight:600}
+.x-wide{margin:22px 0 0;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:center}
+.x-wide .vid{border-radius:14px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;box-shadow:0 18px 50px var(--shadow)}
+@media (max-width:900px){.x-show{grid-template-columns:repeat(2,minmax(0,1fr))}.x-wide{grid-template-columns:minmax(0,1fr)}}
+/* one track in, a whole package out */
+.x-pkg{display:grid;grid-template-columns:minmax(0,300px) 90px minmax(0,1fr);align-items:center;gap:0;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,40px)}
+.x-src{display:flex;flex-direction:column;gap:14px}
+.x-src img{height:auto;width:100%;border-radius:12px;aspect-ratio:1;object-fit:cover;border:1px solid var(--line)}
+.x-file{display:flex;align-items:center;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mut)}
+.x-file b{display:block;color:var(--fg);font-weight:600}
+.x-file i{flex:none;width:34px;height:34px;border-radius:9px;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal}
+.x-arrow{position:relative;height:2px;margin:0 12px;background:linear-gradient(90deg,var(--line),var(--acc2));}
+.x-arrow::after{content:"";position:absolute;right:-2px;top:-6px;border:7px solid transparent;border-left:10px solid var(--acc2);border-right:0}
+.x-arrow::before{content:"";position:absolute;left:0;top:-3px;width:28px;height:8px;border-radius:4px;background:var(--acc2);opacity:.9;animation:flow 2.4s linear infinite}
+@keyframes flow{from{left:0;opacity:0}20%{opacity:1}80%{opacity:1}to{left:calc(100% - 28px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.x-arrow::before{animation:none;display:none}}
+.x-outs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;align-items:end}
+.x-out{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--mut);min-width:0}
+.x-out img{height:auto;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.x-out b{color:var(--fg);font-weight:600;font-size:13px}
+.x-out.yt{grid-column:span 2}
+.x-extra{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:6px}
+.x-chip{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mut)}
+.x-chip b{display:block;color:var(--fg);font-weight:600}
+@media (max-width:980px){.x-pkg{grid-template-columns:minmax(0,1fr)}.x-src{flex-direction:row;align-items:center}.x-src img{width:120px;flex:none}.x-arrow{height:44px;width:2px;margin:12px auto;background:linear-gradient(180deg,var(--line),var(--acc2))}.x-arrow::after{right:auto;left:-6px;top:auto;bottom:-2px;border:7px solid transparent;border-top:10px solid var(--acc2);border-bottom:0}.x-arrow::before{display:none}.x-outs{grid-template-columns:repeat(3,minmax(0,1fr))}.x-out.yt{grid-column:span 3}.x-extra{grid-template-columns:minmax(0,1fr)}}
+/* look switcher */
+.x-looks{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.x-stage{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 26px 70px var(--shadow);background:#000}
+.x-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s ease}
+.x-stage img.on{opacity:1}
+.x-lk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.x-lk button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--mut);text-align:center;border-radius:12px;padding:6px;border:1px solid transparent}
+.x-lk button img{height:auto;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.x-lk button:hover{color:var(--fg);background:var(--hover)}
+.x-lk button[aria-pressed=true]{color:var(--fg);border-color:var(--acc2);background:var(--hover)}
+.x-lk button:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+@media (max-width:760px){.x-looks{grid-template-columns:minmax(0,1fr)}.x-stage{max-width:300px;margin:0 auto;width:100%}.x-lk{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+/* cover art styles */
+.x-arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.x-art{margin:0;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--mut)}
+.x-art img,.x-art .vid{height:auto;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.x-art b{color:var(--fg);font-weight:600}
+.x-art.new b::after{content:"Movement";margin-left:8px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2);border:1px solid var(--acc2);border-radius:999px;padding:1px 7px;vertical-align:2px}
+/* backgrounds and stickers */
+.x-bgs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.x-bggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.x-bggrid figure{margin:0;display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--mut)}
+.x-bggrid .vid{aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.x-stk{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:22px;align-items:center}
+.x-stk img{height:auto;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 50px var(--shadow)}
+.x-list{margin:0;padding-left:20px;color:var(--mut);display:flex;flex-direction:column;gap:6px}
+@media (max-width:900px){.x-bgs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.x-stk{grid-template-columns:minmax(0,1fr)}.x-stk img{max-width:220px}}
+/* lyrics */
+.x-lyr{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.x-lyr .vid{border-radius:14px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;box-shadow:0 18px 50px var(--shadow)}
+@media (max-width:900px){.x-lyr{grid-template-columns:minmax(0,1fr)}}
+/* comparison */
+.x-cmp{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.x-cmp table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+.x-cmp th,.x-cmp td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);color:var(--mut);vertical-align:top}
+.x-cmp thead th{color:var(--fg);font-family:'Space Grotesk',sans-serif;font-size:17px;font-weight:600}
+.x-cmp tbody th{color:var(--fg);font-weight:500}
+.x-cmp tr:last-child th,.x-cmp tr:last-child td{border-bottom:0}
+.x-cmp .us{background:color-mix(in srgb,var(--acc) 9%,transparent);color:var(--fg)}
+.x-cmp thead .us{color:var(--acc2)}
+.ok{color:#2FB574;font-weight:700}.no{color:#E0566B;font-weight:700}
+.x-note{font-size:13px;color:var(--mut2);margin:12px 2px 0}
+/* sticky buy bar on phones */
+.x-buybar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:color-mix(in srgb,var(--card) 94%,transparent);border-top:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transform:translateY(110%);transition:transform .3s ease}
+.x-buybar.show{transform:none}
+.x-buybar .pr{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:var(--fg);line-height:1.1}
+.x-buybar .pr small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--mut)}
+.x-buybar .buy{padding:0 22px}
+@media (min-width:761px){.x-buybar{display:none}}
+@media (prefers-reduced-motion:reduce){.x-buybar{transition:none}}
+.sysline{font-size:13.5px;color:var(--mut2);display:flex;flex-wrap:wrap;gap:4px 14px}
+.sysline span::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--acc2);margin-right:7px;vertical-align:2px;opacity:.8}
+/* feature screenshots: a light tilt and the same three-layer Overlay glare as the hero, on hover */
+.tiltable{position:relative;overflow:hidden;isolation:isolate;transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tiltable .glare{position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;opacity:0;transition:opacity .4s ease;background:linear-gradient(115deg,rgba(255,255,255,0) 38%,rgba(255,255,255,.45) 47%,rgba(255,255,255,.8) 50%,rgba(255,255,255,.45) 53%,rgba(255,255,255,0) 62%);background-size:320% 320%;background-position:var(--gx,50%) var(--gy,50%)}
+.tiltable:hover .glare{opacity:.5}
+.tiltable:hover{transition:transform .15s linear}
+.shot.tiltable:hover{transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+@media (prefers-reduced-motion:reduce){.tiltable{transform:none!important}.tiltable .glare{display:none}}
 </style>
+<link rel="preload" as="image" href="img/looks-v4-1442.webp" imagesrcset="img/looks-v4-720.webp 720w, img/looks-v4-1442.webp 1442w, img/looks-v4.webp 2884w" imagesizes="(max-width:1000px) 92vw, 680px">
 <script src="/releasy/icons/glare.js" defer></script>
 <script>try{if(Date.now()>=new Date(2027,0,1,0,0,0).getTime())document.documentElement.className+=" dealOver"}catch(e){}</script>
 </head>
 <body>
 
 
-<div style="background:#0C0E14;color:#EEF0F6;font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;width:100%;overflow:hidden">
+<div style="background:var(--bg);color:var(--fg);font-family:'Inter',system-ui,sans-serif;font-size:16px;line-height:1.6;width:100%;overflow:hidden">
 
 <!-- NAV -->
 <div style="max-width:1200px;margin:0 auto;padding:22px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-  <a href="/releasy/" style="display:flex;align-items:center;gap:12px;color:#EEF0F6;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;line-height:36.3px">
+  <a href="/releasy/" style="display:flex;align-items:center;gap:12px;color:var(--fg);font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;line-height:36.3px">
     <span class="lg"><img src="/releasy/icons/logo-96.png" width="34" height="34" alt="Releasy logo" class="u5"></span>
     Releasy<span class="brand-ver">v1.3.0</span>
   </a>
   <nav class="nav" style="display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;font-size:15px"><!--menu-->
-    <a href="#features" style="color:#A9B0C3">Features</a>
-    <a href="#how" style="color:#A9B0C3">How it works</a>
-    <a href="#pricing" style="color:#A9B0C3">Pricing</a>
-    <a href="#safety" style="color:#A9B0C3">Windows warning?</a>
-    <a href="#faq" style="color:#A9B0C3">FAQ</a>
-    <a href="/releasy/documentation/" style="color:#A9B0C3">Documentation</a>
-    <a href="/releasy/download/" style="color:#EEF0F6;border:1px solid #3F5BF0;border-radius:8px;padding:5px 14px;font-weight:500">Download</a>
+    <a href="#features" style="color:var(--mut)">Features</a>
+    <a href="#how" style="color:var(--mut)">How it works</a>
+    <a href="#pricing" style="color:var(--mut)">Pricing</a>
+    <a href="#safety" style="color:var(--mut)">Windows warning?</a>
+    <a href="#faq" style="color:var(--mut)">FAQ</a>
+    <a href="/releasy/changelog/" style="color:var(--mut)">What&rsquo;s new</a>
+    <a href="/releasy/documentation/" style="color:var(--mut)">Documentation</a>
+    <a href="/releasy/download/" style="color:var(--fg);border:1px solid var(--acc);border-radius:8px;padding:5px 14px;font-weight:500">Download</a>
     <!--/menu--></nav>
 </div>
 
@@ -160,29 +262,78 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
   <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px">
     <div class="u14">For artists and producers · Windows</div>
     <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance">Your whole release rollout, from one track.</h1>
-    <p style="margin:0;font-size:19px;color:#A9B0C3;max-width:34em">Releasy turns a song into teaser videos for YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and Spotify Canvas, plus captions, hashtags and a release schedule. Design the look once, export everything in one go.</p>
+    <p style="margin:0;font-size:19px;color:var(--mut);max-width:34em">Releasy turns a song into teaser videos for YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and Spotify Canvas, plus captions, hashtags and a release schedule. Design the look once, export everything in one go.</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
       <button type="button" class="btn-main buy" style="padding:14px 26px">Purchase · <span class="d-on">€19.99</span><span class="d-off">€24.99</span></button>
-      <a class="btn-ghost" href="#how" style="border:1px solid #2A3147;color:#EEF0F6;padding:14px 26px;border-radius:10px;font-weight:500;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">See how it works</a>
+      <a class="btn-ghost" href="#how" style="border:1px solid var(--line);color:var(--fg);padding:14px 26px;border-radius:10px;font-weight:500;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">See how it works</a>
     </div>
     <div class="dc" style="--dg:24px"><div class="dc-in"><button type="button" class="dc-t" aria-expanded="false">Have a discount code?</button><span class="dc-f" hidden><input type="text" class="dc-i" placeholder="Discount code" aria-label="Discount code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></span></div></div>
 <div class="betan" style="margin-top:10px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</div>
-    <div class="onl" style="font-size:10px;color:#7F879C;padding:0">Releasy Online. <a href="#online" style="color:#8FA2FF;text-decoration:underline;text-underline-offset:3px">Interested?</a></div>
-    <div class="d-on" style="font-size:14px;color:#FFD35C;font-weight:600">&#9733; Founder&rsquo;s price: <span style="white-space:nowrap">€19.99 <s style="color:#7F879C;font-weight:500">€24.99</s></span> <span style="font-weight:500">· launch offer, ends New Year&rsquo;s Eve</span> <span class="dealHero" style="font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap" hidden>· <span class="dealT"></span> left</span></div>
+    <div class="onl" style="font-size:10px;color:var(--mut2);padding:0">Releasy Online. <a href="#online" style="color:var(--acc2);text-decoration:underline;text-underline-offset:3px">Interested?</a></div>
+    <div class="d-on" style="font-size:14px;color:var(--gold);font-weight:600">&#9733; Founder&rsquo;s price: <span style="white-space:nowrap">€19.99 <s style="color:var(--mut2);font-weight:500">€24.99</s></span> <span style="font-weight:500">· launch offer, ends New Year&rsquo;s Eve</span> <span class="dealHero" style="font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap" hidden>· <span class="dealT"></span> left</span></div>
     <div class="u15">Everything runs on your own computer. No accounts, nothing uploaded.</div>
+    <div class="sysline"><span>Windows 10 and 11, 64-bit</span><span>2.3 MB installer</span><span>Tells you when an update is out</span></div>
   </div>
 
   <!-- app screenshot -->
   <div style="flex:1.5 1 460px;min-width:0">
-    <div class="float-wrap"><div class="tilt3d"><button type="button" class="shot hero-shot" id="heroShot" data-full="img/looks-v4.webp" aria-label="Enlarge screenshot: the Look tab"><img src="img/looks-v4.webp" alt="Releasy editor on the Look tab: a grid of looks, an Instagram Reels preview with the cover art selected and its properties on the right" width="1442" height="932" style="display:block;width:100%;height:auto"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button></div></div>
+    <div class="float-wrap"><div class="tilt3d"><button type="button" class="shot hero-shot" id="heroShot" data-full="img/looks-v4.webp" aria-label="Enlarge screenshot: the Look tab"><img src="img/looks-v4-1442.webp" srcset="img/looks-v4-720.webp 720w, img/looks-v4-1442.webp 1442w, img/looks-v4.webp 2884w" sizes="(max-width:1000px) 92vw, 680px" fetchpriority="high" alt="Releasy editor on the Look tab: a grid of looks, an Instagram Reels preview with the cover art selected and its properties on the right" width="1442" height="932" style="display:block;width:100%;height:auto"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button></div></div>
   </div>
 </div>
 
 <!-- FORMATS STRIP -->
-<div style="border-top:1px solid #2A3147;border-bottom:1px solid #2A3147;background:#11141F">
-  <div style="max-width:1200px;margin:0 auto;padding:22px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center;color:#A9B0C3;font-size:15px">
-    <span style="font-weight:600;color:#EEF0F6">Exports for</span>
+<div style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)">
+  <div style="max-width:1200px;margin:0 auto;padding:22px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center;color:var(--mut);font-size:15px">
+    <span style="font-weight:600;color:var(--fg)">Exports for</span>
     <span style="display:inline-flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:center"><img src="/releasy/icons/youtube.png" width="44" height="44" alt="YouTube and YouTube Shorts" title="YouTube and YouTube Shorts" class="u5"><img src="/releasy/icons/instagram.png" width="44" height="44" alt="Instagram Reels and Instagram feed" title="Instagram Reels and Instagram feed" class="u5"><img src="/releasy/icons/tiktok.png" width="44" height="44" alt="TikTok" title="TikTok" class="u5"><img src="/releasy/icons/spotify.png" width="44" height="44" alt="Spotify Canvas" title="Spotify Canvas" class="u5"></span>
+  </div>
+</div>
+
+
+<!-- MADE WITH RELEASY: real output -->
+<div id="made" class="sec">
+  <div class="sec-head">
+    <div class="kick">Made with Releasy</div>
+    <h2 class="h2">Real teasers, straight out of the app.</h2>
+    <p class="lead">Every clip here was rendered by Releasy from one track and one cover, with no other editing. Same song, a different look per format.</p>
+  </div>
+  <div class="x-show">
+    <figure class="x-phone"><video class="vid av" muted loop playsinline preload="none" poster="media/sc-reels.webp" aria-label="Instagram Reels teaser made with Releasy"><source src="media/sc-reels.mp4" type="video/mp4"></video><figcaption class="x-cap"><b>Instagram Reels</b><span>9:16 · Night drive</span></figcaption></figure>
+    <figure class="x-phone"><video class="vid av" muted loop playsinline preload="none" poster="media/sc-shorts.webp" aria-label="YouTube Shorts teaser made with Releasy"><source src="media/sc-shorts.mp4" type="video/mp4"></video><figcaption class="x-cap"><b>YouTube Shorts</b><span>9:16 · Hyperdrive</span></figcaption></figure>
+    <figure class="x-phone"><video class="vid av" muted loop playsinline preload="none" poster="media/sc-tiktok.webp" aria-label="TikTok teaser made with Releasy"><source src="media/sc-tiktok.mp4" type="video/mp4"></video><figcaption class="x-cap"><b>TikTok</b><span>9:16 · Neon outline</span></figcaption></figure>
+    <figure class="x-phone"><video class="vid av" muted loop playsinline preload="none" poster="media/sc-canvas.webp" aria-label="Spotify Canvas loop made with Releasy"><source src="media/sc-canvas.mp4" type="video/mp4"></video><figcaption class="x-cap"><b>Spotify Canvas</b><span>8 s loop · Sunset CD</span></figcaption></figure>
+  </div>
+  <div class="x-wide">
+    <video class="vid av" muted loop playsinline preload="none" poster="media/sc-yt.webp" aria-label="YouTube 16:9 video made with Releasy"><source src="media/sc-yt.mp4" type="video/mp4"></video>
+    <div><h3 class="u2">And the full song for YouTube</h3><p class="u1" style="margin-top:8px">The 16:9 version runs for the whole track, with the cover, title and a visualizer that follows the music. Clips here are silent; your exports have the song.</p></div>
+  </div>
+</div>
+
+<!-- ONE TRACK IN, A WHOLE PACKAGE OUT -->
+<div id="package" class="sec">
+  <div class="sec-head">
+    <div class="kick">What you get</div>
+    <h2 class="h2">One track in. A whole release package out.</h2>
+  </div>
+  <div class="x-pkg">
+    <div class="x-src">
+      <img src="media/art-card.webp" alt="Cover art: a sunset over purple hills" width="420" height="420" loading="lazy">
+      <div class="x-file"><i aria-hidden="true">&#9835;</i><span><b>afterglow.wav</b>your track + cover</span></div>
+    </div>
+    <div class="x-arrow" aria-hidden="true"></div>
+    <div class="x-outs">
+      <div class="x-out yt"><img src="media/fmt-yt.webp" alt="YouTube 16:9" width="640" height="360" loading="lazy"><b>YouTube</b>16:9, full song</div>
+      <div class="x-out"><img src="media/fmt-shorts.webp" alt="YouTube Shorts 9:16" width="270" height="480" loading="lazy"><b>Shorts</b>9:16</div>
+      <div class="x-out"><img src="media/fmt-reels.webp" alt="Instagram Reels 9:16" width="270" height="480" loading="lazy"><b>Reels</b>9:16</div>
+      <div class="x-out"><img src="media/fmt-igfeed.webp" alt="Instagram feed 4:5" width="384" height="480" loading="lazy"><b>IG feed</b>4:5</div>
+      <div class="x-out"><img src="media/fmt-tiktok.webp" alt="TikTok 9:16" width="270" height="480" loading="lazy"><b>TikTok</b>9:16</div>
+      <div class="x-out"><img src="media/fmt-canvas.webp" alt="Spotify Canvas loop" width="270" height="480" loading="lazy"><b>Canvas</b>3 to 8 s loop</div>
+      <div class="x-extra">
+        <div class="x-chip"><b>Captions and hashtags</b>Post copy written for every platform</div>
+        <div class="x-chip"><b>Release schedule</b>Day by day, as .ics for your calendar or .csv</div>
+        <div class="x-chip"><b>Up to six snippets</b>Each one in every format, in one export</div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -192,7 +343,74 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
     <div class="u6">See it in action</div>
     <h2 class="u7 one">From first snippet to final export.</h2>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:28px"><figure class="u8"><button type="button" class="shot" data-full="img/editor-v4.webp" aria-label="Enlarge screenshot: Check every format"><img src="img/editor-v4.webp" alt="Releasy editor with your track and cover art loaded, an Instagram Reels preview with the title selected, the player and the snippet waveform" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Check every format</h3><p class="u1">Switch between YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and more while you work, and pick your snippets right on the waveform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/lyrics-v4.webp" aria-label="Enlarge screenshot: Time your lyrics"><img src="img/lyrics-v4.webp" alt="Releasy Lyrics view with timed lines on the left and a live 16:9 preview on the right" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Time your lyrics</h3><p class="u1">Paste your lyrics, stamp each line while the song plays, and watch them appear in the preview.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/planner-v4.webp" aria-label="Enlarge screenshot: Plan the whole rollout"><img src="img/planner-v4.webp" alt="Releasy Release Planner with a dated post schedule, captions and platform tags" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Plan the whole rollout</h3><p class="u1">A day-by-day schedule counted back from your release date, with post copy for every platform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot" data-full="img/export-v4.webp" aria-label="Enlarge screenshot: Export everything in one go"><img src="img/export-v4.webp" alt="Releasy Export package window with snippets, formats, on-video options and file names" width="1442" height="932" loading="lazy" class="u9"></button><figcaption><h3 class="u10">Export everything in one go</h3><p class="u1">Choose your snippets, formats and what shows on the video, and render the whole package at once.</p></figcaption></figure></div>
+  <div style="display:flex;flex-wrap:wrap;gap:28px"><figure class="u8"><button type="button" class="shot tiltable" data-full="img/editor-v4.webp" aria-label="Enlarge screenshot: Check every format"><img src="img/editor-v4-1442.webp" srcset="img/editor-v4-720.webp 720w, img/editor-v4-1442.webp 1442w, img/editor-v4.webp 2884w" sizes="(max-width:1000px) 92vw, 580px" alt="Releasy editor with your track and cover art loaded, an Instagram Reels preview with the title selected, the player and the snippet waveform" width="1442" height="932" loading="lazy" class="u9"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button><figcaption><h3 class="u10">Check every format</h3><p class="u1">Switch between YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and more while you work, and pick your snippets right on the waveform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot tiltable" data-full="img/lyrics-v4.webp" aria-label="Enlarge screenshot: Time your lyrics"><img src="img/lyrics-v4-1442.webp" srcset="img/lyrics-v4-720.webp 720w, img/lyrics-v4-1442.webp 1442w, img/lyrics-v4.webp 2884w" sizes="(max-width:1000px) 92vw, 580px" alt="Releasy Lyrics view with timed lines on the left and a live 16:9 preview on the right" width="1442" height="932" loading="lazy" class="u9"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button><figcaption><h3 class="u10">Time your lyrics</h3><p class="u1">Paste your lyrics, stamp each line while the song plays, and watch them appear in the preview.</p></figcaption></figure><figure class="u8"><button type="button" class="shot tiltable" data-full="img/planner-v4.webp" aria-label="Enlarge screenshot: Plan the whole rollout"><img src="img/planner-v4-1442.webp" srcset="img/planner-v4-720.webp 720w, img/planner-v4-1442.webp 1442w, img/planner-v4.webp 2884w" sizes="(max-width:1000px) 92vw, 580px" alt="Releasy Release Planner with a dated post schedule, captions and platform tags" width="1442" height="932" loading="lazy" class="u9"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button><figcaption><h3 class="u10">Plan the whole rollout</h3><p class="u1">A day-by-day schedule counted back from your release date, with post copy for every platform.</p></figcaption></figure><figure class="u8"><button type="button" class="shot tiltable" data-full="img/export-v4.webp" aria-label="Enlarge screenshot: Export everything in one go"><img src="img/export-v4-1442.webp" srcset="img/export-v4-720.webp 720w, img/export-v4-1442.webp 1442w, img/export-v4.webp 2884w" sizes="(max-width:1000px) 92vw, 580px" alt="Releasy Export package window with snippets, formats, on-video options and file names" width="1442" height="932" loading="lazy" class="u9"><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span><span class="glare" aria-hidden="true"></span></button><figcaption><h3 class="u10">Export everything in one go</h3><p class="u1">Choose your snippets, formats and what shows on the video, and render the whole package at once.</p></figcaption></figure></div>
+</div>
+
+
+<!-- LOOK SWITCHER -->
+<div id="looks" class="sec">
+  <div class="x-looks">
+    <div class="x-stage" id="lkStage"><img src="media/look-0.webp" alt="The Night drive look on an Instagram Reels teaser" width="540" height="960" class=on loading="lazy"><img src="media/look-12.webp" alt="The Hyperdrive look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-4.webp" alt="The Sparkle grid look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-9.webp" alt="The Royal look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-8.webp" alt="The Neon outline look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-1.webp" alt="The Jewel case look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-5.webp" alt="The Heartbeat look on an Instagram Reels teaser" width="540" height="960" loading="lazy"><img src="media/look-15.webp" alt="The Sunset CD look on an Instagram Reels teaser" width="540" height="960" loading="lazy"></div>
+    <div>
+      <div class="kick">Looks</div>
+      <h2 class="h2">Pick a look. Watch your release change.</h2>
+      <p class="lead">Sixteen ready-made looks, all in the colors of your cover. Each one is a starting point: change the background, visualizer, fonts and cover style until it feels like the record.</p>
+      <div class="x-lk" id="lkBtns" role="group" aria-label="Looks"><button type="button" aria-pressed="true" data-k="0"><img src="media/look-0.webp" alt="" width="540" height="960" loading="lazy">Night drive</button><button type="button" aria-pressed="false" data-k="1"><img src="media/look-12.webp" alt="" width="540" height="960" loading="lazy">Hyperdrive</button><button type="button" aria-pressed="false" data-k="2"><img src="media/look-4.webp" alt="" width="540" height="960" loading="lazy">Sparkle grid</button><button type="button" aria-pressed="false" data-k="3"><img src="media/look-9.webp" alt="" width="540" height="960" loading="lazy">Royal</button><button type="button" aria-pressed="false" data-k="4"><img src="media/look-8.webp" alt="" width="540" height="960" loading="lazy">Neon outline</button><button type="button" aria-pressed="false" data-k="5"><img src="media/look-1.webp" alt="" width="540" height="960" loading="lazy">Jewel case</button><button type="button" aria-pressed="false" data-k="6"><img src="media/look-5.webp" alt="" width="540" height="960" loading="lazy">Heartbeat</button><button type="button" aria-pressed="false" data-k="7"><img src="media/look-15.webp" alt="" width="540" height="960" loading="lazy">Sunset CD</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- COVER ART STYLES -->
+<div id="cover-styles" class="sec">
+  <div class="sec-head">
+    <div class="kick">Cover art</div>
+    <h2 class="h2">Ten ways to frame your cover.</h2>
+    <p class="lead">From a clean card to a jewel case, a vinyl sleeve or a game cartridge. Then make it float, bounce to the beat or sway in 3D with a light glare.</p>
+  </div>
+  <div class="x-arts"><figure class="x-art"><img src="media/art-card.webp" alt="Card cover art style" width="420" height="420" loading="lazy"><figcaption><b>Card</b></figcaption></figure><figure class="x-art"><img src="media/art-polaroid.webp" alt="Polaroid cover art style" width="420" height="420" loading="lazy"><figcaption><b>Polaroid</b></figcaption></figure><figure class="x-art"><img src="media/art-glow.webp" alt="Glow frame cover art style" width="420" height="420" loading="lazy"><figcaption><b>Glow frame</b></figcaption></figure><figure class="x-art"><img src="media/art-frame.webp" alt="Gallery frame cover art style" width="420" height="420" loading="lazy"><figcaption><b>Gallery frame</b></figcaption></figure><figure class="x-art"><img src="media/art-reflect.webp" alt="Reflection cover art style" width="420" height="420" loading="lazy"><figcaption><b>Reflection</b></figcaption></figure><figure class="x-art"><img src="media/art-vinyl.webp" alt="Vinyl and sleeve cover art style" width="420" height="420" loading="lazy"><figcaption><b>Vinyl and sleeve</b></figcaption></figure><figure class="x-art"><img src="media/art-case.webp" alt="Case / wrap cover art style" width="420" height="420" loading="lazy"><figcaption><b>Case / wrap</b></figcaption></figure><figure class="x-art"><img src="media/art-cd.webp" alt="CD cover art style" width="420" height="420" loading="lazy"><figcaption><b>CD</b></figcaption></figure><figure class="x-art"><img src="media/art-lp.webp" alt="LP record cover art style" width="420" height="420" loading="lazy"><figcaption><b>LP record</b></figcaption></figure><figure class="x-art"><img src="media/art-cart.webp" alt="Cartridge cover art style" width="420" height="420" loading="lazy"><figcaption><b>Cartridge</b></figcaption></figure><figure class="x-art new"><video class="vid av" muted loop playsinline preload="none" poster="media/art-sway3d.webp" aria-label="3D sway movement with a glare"><source src="media/art-sway3d.mp4" type="video/mp4"></video><figcaption><b>3D sway</b></figcaption></figure></div>
+</div>
+
+<!-- BACKGROUNDS AND STICKERS -->
+<div id="backgrounds" class="sec">
+  <div class="x-bgs">
+    <div>
+      <div class="kick">Backgrounds</div>
+      <h2 class="h2">Backgrounds that move with the music.</h2>
+      <p class="lead" style="margin-bottom:24px">Animated backgrounds react to your track, each with its own controls: move the center, change sizes and speeds. Or use your own image, video or GIF.</p>
+      <div class="x-bggrid"><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-stars.webp" aria-label="Starfield warp background"><source src="media/bg-stars.mp4" type="video/mp4"></video><figcaption>Starfield warp</figcaption></figure><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-halftone.webp" aria-label="Halftone pulse background"><source src="media/bg-halftone.mp4" type="video/mp4"></video><figcaption>Halftone pulse</figcaption></figure><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-rays.webp" aria-label="Light rays background"><source src="media/bg-rays.mp4" type="video/mp4"></video><figcaption>Light rays</figcaption></figure><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-ripples.webp" aria-label="Ripples background"><source src="media/bg-ripples.mp4" type="video/mp4"></video><figcaption>Ripples</figcaption></figure><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-plasma.webp" aria-label="Plasma background"><source src="media/bg-plasma.mp4" type="video/mp4"></video><figcaption>Plasma</figcaption></figure><figure><video class="vid av" muted loop playsinline preload="none" poster="media/bg-waves.webp" aria-label="Waves background"><source src="media/bg-waves.mp4" type="video/mp4"></video><figcaption>Waves</figcaption></figure></div>
+    </div>
+    <div>
+      <div class="kick">Stickers</div>
+      <h2 class="h2">Stickers, tinted to match.</h2>
+      <div class="x-stk">
+        <img src="media/stickers.webp" alt="A Reels teaser with an Out now tag, a New! burst, a heart, sparkles and a record sticker" width="540" height="960" loading="lazy">
+        <ul class="x-list">
+          <li>Ready-made tags like Out now, Pre-save and Link in bio</li>
+          <li>Animated stickers that loop in the video</li>
+          <li>Change the hue, saturation and brightness, or tint them</li>
+          <li>Drop in your own PNG or animated GIF</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LYRICS -->
+<div id="lyrics" class="sec">
+  <div class="x-lyr">
+    <video class="vid av" muted loop playsinline preload="none" poster="media/lyrics.webp" aria-label="Timed lyrics on a 16:9 video made with Releasy"><source src="media/lyrics.mp4" type="video/mp4"></video>
+    <div>
+      <div class="kick">Lyrics</div>
+      <h2 class="h2">Lyrics, right on the beat.</h2>
+      <p class="lead" style="margin-bottom:16px">Paste your lyrics, then press Enter as each line starts while the song plays. That is all the timing takes.</p>
+      <ul class="x-list">
+        <li>Fix any line by hand, or nudge it by a tenth of a second</li>
+        <li>Your own font, size, colour and animation</li>
+        <li>Show the lines around the current one, dimmed</li>
+        <li>Import and export .lrc files</li>
+      </ul>
+    </div>
+  </div>
 </div>
 
 <!-- FEATURES -->
@@ -213,7 +431,7 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
     </div>
     <div class="u3">
       <h3 class="u2">Looks that match your cover</h3>
-      <p class="u1">Colors come from your cover art. Try backgrounds, visualizers, fonts and text animations, then shuffle until it feels like the record.</p>
+      <p class="u1">Colors come from your cover art. Try backgrounds, visualizers, fonts, cover styles and text animations, then shuffle until it feels like the record.</p>
     </div>
     <div class="u3">
       <h3 class="u2">Lyrics, timed to the beat</h3>
@@ -244,7 +462,9 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
   </div>
 <!-- TOUR ANIMATION -->
 <style>
-#tourAnim{--line:#2A3147;--fg:#EEF0F6;--mut:#A9B0C3;--acc2:#8FA2FF;--hl:#8FA2FF;margin-top:48px}
+#tourAnim{margin-top:48px}
+#tourAnim .ta-stage{--line:#2A3147;--fg:#EEF0F6;--mut:#A9B0C3;--acc2:#8FA2FF;--hl:#8FA2FF}
+#tourAnim{--hl:var(--acc2)}
 #tourAnim *{box-sizing:border-box}
 
 .ta-stage{position:relative;width:100%;aspect-ratio:1442/932;transition:height .25s ease-out;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#000;max-width:100%;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -255,15 +475,15 @@ dialog#nosale button:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
 .ta-layer{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform,opacity}
 .ta-layer img{display:block;width:100%;height:100%;user-select:none;-webkit-user-drag:none}
 .ta-hl{position:absolute;z-index:6;border:2px solid var(--hl);border-radius:8px;box-shadow:0 0 0 3px rgba(143,162,255,.25),0 0 22px rgba(143,162,255,.45);opacity:0;pointer-events:none}
-.ta-cap{position:absolute;z-index:5;left:0;right:0;bottom:0;padding:56px 24px 20px;background:linear-gradient(to top,rgba(8,10,16,.92),rgba(8,10,16,.55) 55%,transparent);color:#EEF0F6;pointer-events:none;transition:opacity .35s ease}
-.ta-cap .n{font:600 12px 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8FA2FF;margin-bottom:6px}
+.ta-cap{position:absolute;z-index:5;left:0;right:0;bottom:0;padding:56px 24px 20px;background:linear-gradient(to top,rgba(8,10,16,.92),rgba(8,10,16,.55) 55%,transparent);color:var(--fg);pointer-events:none;transition:opacity .35s ease}
+.ta-cap .n{font:600 12px 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);margin-bottom:6px}
 .ta-stage.small .ta-cap{padding:30px 20px 12px}.ta-stage.small .ta-cap .d{display:none}.ta-stage.small .ta-cap .t{font-size:clamp(18px,2.4vw,24px)}
 .ta-cap .t{font:700 clamp(20px,3.2vw,32px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.01em;margin:0 0 4px}
-.ta-cap .d{font-size:clamp(13px,1.6vw,17px);color:#C5CBDB;margin:0;max-width:40em}
+.ta-cap .d{font-size:clamp(13px,1.6vw,17px);color:var(--mut3);margin:0;max-width:40em}
 .ta-pp{position:absolute;z-index:7;right:14px;top:14px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(8,10,16,.6);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:.0;transition:opacity .2s}
 .ta-stage:hover .ta-pp,.ta-pp:focus-visible,.ta-stage.paused .ta-pp{opacity:1}
 .ta-pp svg{width:14px;height:14px;fill:currentColor}
-.ta-pp:focus-visible{outline:2px solid #8FA2FF;outline-offset:2px}
+.ta-pp:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 .ta-bar{display:flex;gap:6px;margin-top:14px}
 .ta-seg{flex:1;height:22px;background:none;border:0;padding:0;cursor:pointer;position:relative;color:var(--mut);font:500 12px 'Inter',sans-serif;text-align:left}
 .ta-seg i{display:block;height:3px;border-radius:2px;background:var(--line);margin-bottom:6px;overflow:hidden}
@@ -356,32 +576,56 @@ t=reduce?DUR-200:0;size();update();
 </script>
 </div>
 
+
+<!-- COMPARISON -->
+<div id="compare" class="sec">
+  <div class="sec-head">
+    <div class="kick">Compared</div>
+    <h2 class="h2">Why not just do it by hand?</h2>
+  </div>
+  <div class="x-cmp"><table>
+    <thead><tr><th scope="col"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Feature</span></th><th scope="col" class="us">Releasy</th><th scope="col">A video editor, by hand</th><th scope="col">Online teaser tools (typical)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Price</th><td class="us">One time, <span class="d-on">€19.99</span><span class="d-off">€24.99</span></td><td>Your editor, plus your evenings</td><td>Monthly subscription</td></tr>
+      <tr><th scope="row">Every format from one design</th><td class="us"><span class="ok">&#10003;</span> Six formats, one export</td><td><span class="no">&#10007;</span> Rebuild each size</td><td>Often</td></tr>
+      <tr><th scope="row">Your music stays on your computer</th><td class="us"><span class="ok">&#10003;</span></td><td><span class="ok">&#10003;</span></td><td><span class="no">&#10007;</span> Uploaded</td></tr>
+      <tr><th scope="row">Works offline</th><td class="us"><span class="ok">&#10003;</span></td><td>Depends</td><td><span class="no">&#10007;</span></td></tr>
+      <tr><th scope="row">Audio-reactive visualizers</th><td class="us"><span class="ok">&#10003;</span></td><td>Plugins and keyframes</td><td>Sometimes</td></tr>
+      <tr><th scope="row">Timed lyrics on the video</th><td class="us"><span class="ok">&#10003;</span> Tap along</td><td>Keyframe each line</td><td>Sometimes</td></tr>
+      <tr><th scope="row">Captions, hashtags and a post schedule</th><td class="us"><span class="ok">&#10003;</span></td><td><span class="no">&#10007;</span></td><td>Sometimes</td></tr>
+      <tr><th scope="row">Account needed</th><td class="us">No</td><td>Depends</td><td>Yes</td></tr>
+    </tbody>
+  </table></div>
+  <p class="x-note">"Online teaser tools" describes what these services usually offer; details differ per service.</p>
+</div>
+
 <!-- PRICING -->
 <div id="pricing" class="u16">
-  <div style="background:#151926;border:1px solid #2A3147;border-radius:20px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+  <div style="background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:40px;align-items:center">
     <div class="u21">
       <div class="u14">Pricing</div>
       <h2 class="u7">One purchase. Yours to keep.</h2>
       <p class="u19">One-time purchase. Pay once, keep it. No subscription.</p>
-      <ul style="margin:0;padding-left:20px;color:#A9B0C3;display:flex;flex-direction:column;gap:6px">
+      <ul style="margin:0;padding-left:20px;color:var(--mut);display:flex;flex-direction:column;gap:6px">
         <li>The full Releasy app for Windows</li>
         <li>Every format, every export option, no watermark</li>
         <li>Free updates for life, for as long as version 1 is in development and has not been replaced by a version 2</li>
+        <li>Releasy checks for updates every time it starts and tells you when a new version is out</li>
       </ul>
     </div>
-    <div style="flex:1 1 300px;min-width:0;background:#0C0E14;border:1px solid #2A3147;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-      <div class="d-on" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,200,50,.12);border:1px solid rgba(255,200,50,.45);color:#FFD35C;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase">&#9733; Founder&rsquo;s price</div>
+    <div style="flex:1 1 300px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
+      <div class="d-on" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,200,50,.12);border:1px solid rgba(255,200,50,.45);color:var(--gold);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase">&#9733; Founder&rsquo;s price</div>
       <div style="display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px">
         <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:52px;line-height:1"><span class="d-on">€19.99</span><span class="d-off">€24.99</span></div>
-        <div class="d-on" style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:24px;color:#7F879C;text-decoration:line-through;text-decoration-thickness:2px"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Regular price </span>€24.99</div>
+        <div class="d-on" style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:24px;color:var(--mut2);text-decoration:line-through;text-decoration-thickness:2px"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Regular price </span>€24.99</div>
       </div>
-      <div class="d-on" style="color:#FFD35C;font-size:14px;font-weight:600">Save €5 (20% off) · Launch offer ends New Year&rsquo;s Eve</div>
-      <div id="dealClock" class="d-on" style="color:#FFD35C;font-size:14px;font-variant-numeric:tabular-nums" hidden>Offer ends in <b class="dealT" style="font-weight:600"></b></div>
+      <div class="d-on" style="color:var(--gold);font-size:14px;font-weight:600">Save €5 (20% off) · Launch offer ends New Year&rsquo;s Eve</div>
+      <div id="dealClock" class="d-on" style="color:var(--gold);font-size:14px;font-variant-numeric:tabular-nums" hidden>Offer ends in <b class="dealT" style="font-weight:600"></b></div>
       <div class="u22 d-off blk">One-time purchase · no account · 7-day free trial</div>
       <div class="u22">Euros, one time. Price includes VAT.</div>
       <button type="button" class="btn-main buy" style="padding:14px 26px;width:100%;justify-content:center">Purchase</button>
       <div class="dc" style="--dg:16px"><div class="dc-in"><button type="button" class="dc-t" aria-expanded="false">Have a discount code?</button><span class="dc-f" hidden><input type="text" class="dc-i" placeholder="Discount code" aria-label="Discount code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></span></div></div>
-<div class="u22" style="border-left:2px solid #3F5BF0;padding-left:12px;color:#C3C9DA"><b style="color:#EEF0F7;font-weight:600">Check your spam folder.</b> Your license key is emailed to you right after payment. It sometimes lands in spam or junk, so look there if it has not arrived within a few minutes.</div>
+<div class="u22" style="border-left:2px solid var(--acc);padding-left:12px;color:var(--mut3)"><b style="color:var(--fg);font-weight:600">Check your spam folder.</b> Your license key is emailed to you right after payment. It sometimes lands in spam or junk, so look there if it has not arrived within a few minutes.</div>
 <div class="betan" style="margin-top:10px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</div>
       <div class="u22">Windows 10 and 11. A Mac version is planned.</div>
     </div>
@@ -390,32 +634,32 @@ t=reduce?DUR-200:0;size();update();
 
 <!-- SAFETY -->
 <div id="safety" style="max-width:1200px;margin:0 auto;padding:72px 24px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px">
-  <div style="flex:1 1 380px;min-width:0;background:#1b1810;border:1px solid #4a3f1c;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px">
-    <div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#FFD35C;font-weight:600">Before you install</div>
+  <div style="flex:1 1 380px;min-width:0;background:var(--betabg);border:1px solid var(--betaline);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:14px">
+    <div style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600">Before you install</div>
     <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-.015em;text-wrap:balance">Why Windows or your browser may call Releasy "unsafe".</h2>
     <p class="u1">You may see "Dangerous download blocked" in Chrome, or "Windows protected your PC" from SmartScreen. That sounds alarming, so here is what it actually means.</p>
     <p class="u1">These warnings do not mean the app was scanned and found harmful. They appear for any installer that is new and not yet widely downloaded, or that is not signed with a paid code-signing certificate. Releasy is a small independent app, so it falls in both groups for now.</p>
   </div>
-  <div style="flex:1 1 380px;min-width:0;background:#151926;border:1px solid #2A3147;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:18px">
+  <div style="flex:1 1 380px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:18px">
     <h3 class="u2">How to install it anyway</h3>
-    <ol style="margin:0;padding-left:22px;color:#A9B0C3;display:flex;flex-direction:column;gap:10px">
-      <li><b class="u4">Only if you got it from this website or the <a href="https://github.com/Legendary-VibeCoded/Releasy-public" rel="noopener" style="color:#8FA2FF">Releasy GitHub page</a>.</b> Never run a copy from anywhere else.</li>
+    <ol style="margin:0;padding-left:22px;color:var(--mut);display:flex;flex-direction:column;gap:10px">
+      <li><b class="u4">Only if you got it from this website or the <a href="https://github.com/Legendary-VibeCoded/Releasy-public" rel="noopener" style="color:var(--acc2)">Releasy GitHub page</a>.</b> Never run a copy from anywhere else.</li>
       <li><b class="u4">In Chrome:</b> open the downloads list, find the Releasy installer and choose <b class="u4">Keep</b>.</li>
       <li><b class="u4">In Windows SmartScreen:</b> click <b class="u4">More info</b>, then <b class="u4">Run anyway</b>.</li>
       <li>Follow the installer. Releasy installs for your user account only and needs no admin rights.</li>
     </ol>
-    <div style="border-top:1px solid #2A3147;padding-top:16px;color:#A9B0C3;font-size:15px">What Releasy does not do: it does not upload your music, ask for an account or send your files anywhere. Your audio, pictures and videos stay on your computer. The only thing fetched online is the fonts.</div>
+    <div style="border-top:1px solid var(--line);padding-top:16px;color:var(--mut);font-size:15px">What Releasy does not do: it does not upload your music, ask for an account or send your files anywhere. Your audio, pictures and videos stay on your computer. Online it only fetches fonts, checks your license once and looks for a newer version.</div>
   </div>
 </div>
 
 <!-- RELEASY ONLINE WAITING LIST -->
 <div id="online" class="u17">
-  <div style="background:#151926;border:1px solid #2A3147;border-radius:18px;padding:36px;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start">
+  <div style="background:var(--card);border:1px solid var(--line);border-radius:18px;padding:36px;display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start">
   <div class="u21">
     <div class="u14">Maybe later</div>
     <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(26px,3.4vw,36px);line-height:1.15;letter-spacing:-.015em;text-wrap:balance">Releasy Online: in your browser, with a monthly plan.</h2>
-    <p style="margin:0;color:#A9B0C3;max-width:40em">The Windows app is a one-time purchase and stays that way, with no account. If enough people ask for it, I will also offer the same app in your browser for a low monthly price, for example if you use a Mac, a phone, or another system the Windows app does not run on, or if you would rather not install anything and just log in on any computer. Leave your email and I will send you one message when it is ready.</p>
-    <p style="margin:0;color:#A9B0C3;max-width:40em;border-left:2px solid #3F5BF0;padding-left:14px"><b class="u4">Only if enough people are interested.</b> Releasy Online is an idea, not a promise. I will only build it if enough people sign up, so your email here is a vote for it. If it does not happen, you will not hear from me.</p>
+    <p style="margin:0;color:var(--mut);max-width:40em">The Windows app is a one-time purchase and stays that way, with no account. If enough people ask for it, I will also offer the same app in your browser for a low monthly price, for example if you use a Mac, a phone, or another system the Windows app does not run on, or if you would rather not install anything and just log in on any computer. Leave your email and I will send you one message when it is ready.</p>
+    <p style="margin:0;color:var(--mut);max-width:40em;border-left:2px solid var(--acc);padding-left:14px"><b class="u4">Only if enough people are interested.</b> Releasy Online is an idea, not a promise. I will only build it if enough people sign up, so your email here is a vote for it. If it does not happen, you will not hear from me.</p>
   </div>
   <div style="flex:1 1 380px;min-width:0">
     <form id="wlForm" novalidate style="display:flex;flex-direction:column;gap:12px;max-width:520px">
@@ -424,9 +668,9 @@ t=reduce?DUR-200:0;size();update();
       <label class="wl-l" for="wlPlat">Which computer do you use?</label>
       <select class="wl-i" id="wlPlat"><option value="windows">Windows</option><option value="mac">Mac</option><option value="other">Something else</option></select>
       <input type="text" id="wlWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <label class="wl-c"><input type="checkbox" id="wlConsent"><span>I agree that Legendary Tunes uses my email address to confirm this signup and to send me one email when Releasy Online is available. I can unsubscribe at any time. See the <a href="/releasy/privacy/#waitlist" style="color:#8FA2FF">privacy policy</a>.</span></label>
+      <label class="wl-c"><input type="checkbox" id="wlConsent"><span>I agree that Legendary Tunes uses my email address to confirm this signup and to send me one email when Releasy Online is available. I can unsubscribe at any time. See the <a href="/releasy/privacy/#waitlist" style="color:var(--acc2)">privacy policy</a>.</span></label>
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
-        <button type="submit" id="wlGo" class="btn-main" style="background:#3F5BF0;color:#fff;border:0;border-radius:10px;min-height:44px;padding:0 24px;font:inherit;font-weight:600;cursor:pointer">Tell me when it is ready</button>
+        <button type="submit" id="wlGo" class="btn-main" style="background:var(--acc);color:#fff;border:0;border-radius:10px;min-height:44px;padding:0 24px;font:inherit;font-weight:600;cursor:pointer">Tell me when it is ready</button>
         <span id="wlMsg" role="status" aria-live="polite" class="u15"></span>
       </div>
     </form>
@@ -440,8 +684,8 @@ t=reduce?DUR-200:0;size();update();
     <div class="u6">FAQ</div>
     <h2 class="u7">Questions people ask first.</h2>
   </div>
-  <div style="display:flex;flex-direction:column;border-top:1px solid #2A3147">
-    <details class="faq" name="faq" open><summary>What do I need to get started?</summary><p>A WAV, MP3, FLAC or M4A file of your track and, ideally, your cover art as a JPG or PNG. That is all. There is no account to create and no sign-in.</p></details><details class="faq" name="faq"><summary>Which video formats can I export?</summary><p>YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and Spotify Canvas. You can switch between them in the preview and check what each platform covers with the safe zones.</p></details><details class="faq" name="faq"><summary>Does my music get uploaded anywhere?</summary><p>No. Your audio, pictures and videos are never uploaded, and the videos are rendered on your own computer. The only thing fetched from the internet is the typefaces from Google Fonts.</p></details><details class="faq" name="faq"><summary>Can I make more than one teaser from one song?</summary><p>Yes. A project holds up to six snippets, each with its own start and end, name, top line, bottom line and status badge. Export them all, in all formats, in one go.</p></details><details class="faq" name="faq"><summary>Can I show lyrics on the video?</summary><p>Yes. Paste your lyrics, stamp each line to the music while the song plays, correct any timing by hand and show the lyrics in the style you like.</p></details><details class="faq" name="faq"><summary>What do I get when I export?</summary><p>Video files for each snippet and format, saved into a folder, as a .zip or file by file. You can also export a version without the status badge.</p></details><details class="faq" name="faq"><summary>Does it work without internet?</summary><p>Yes, once installed. Without a connection the built-in fonts fall back to system fonts, and fonts you upload yourself are unaffected.</p></details><details class="faq" name="faq"><summary>Does Releasy remember my files between sessions?</summary><p>Your titles, looks, snippets and plan are saved automatically. Files you load, such as your track, cover art and backgrounds, are not kept, so add them again next time. Presets keep most of them (not audio or video), so save one when you stop working.</p></details><details class="faq" name="faq"><summary>Can I plan the release itself?</summary><p>Yes. The Release Planner builds a post schedule with captions and hashtags. Save it as a .ics file for your calendar or a .csv for a spreadsheet.</p></details><details class="faq" name="faq"><summary>Is there a Mac version?</summary><p>Not yet. Windows comes first, and a Mac version is planned, with no date yet.</p></details><details class="faq" name="faq"><summary>Is Releasy connected to Instagram, TikTok, YouTube or Spotify?</summary><p>No. It is independent software. Those names only describe the video sizes and layouts Releasy can make.</p></details>
+  <div style="display:flex;flex-direction:column;border-top:1px solid var(--line)">
+    <details class="faq" name="faq" open><summary>What do I need to get started?</summary><p>A WAV, MP3, FLAC or M4A file of your track and, ideally, your cover art as a JPG or PNG. That is all. There is no account to create and no sign-in.</p></details><details class="faq" name="faq"><summary>Which video formats can I export?</summary><p>YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and Spotify Canvas. You can switch between them in the preview and check what each platform covers with the safe zones.</p></details><details class="faq" name="faq"><summary>Does my music get uploaded anywhere?</summary><p>No. Your audio, pictures and videos are never uploaded, and the videos are rendered on your own computer. Releasy only goes online for the typefaces from Google Fonts, to activate your license once, and to check GitHub for a newer version. Nothing about you or your music is sent.</p></details><details class="faq" name="faq"><summary>Can I make more than one teaser from one song?</summary><p>Yes. A project holds up to six snippets, each with its own start and end, name, top line, bottom line and status badge. Export them all, in all formats, in one go.</p></details><details class="faq" name="faq"><summary>Can I show lyrics on the video?</summary><p>Yes. Paste your lyrics, stamp each line to the music while the song plays, correct any timing by hand and show the lyrics in the style you like.</p></details><details class="faq" name="faq"><summary>What do I get when I export?</summary><p>Video files for each snippet and format, saved into a folder, as a .zip or file by file. You can also export a version without the status badge.</p></details><details class="faq" name="faq"><summary>Does it work without internet?</summary><p>Yes. It needs the internet once, to activate your license key. After that everything works offline: the built-in fonts fall back to system fonts, fonts you upload yourself are unaffected, and the update check simply waits until you are online again.</p></details><details class="faq" name="faq"><summary>How do updates work?</summary><p>Every time Releasy starts, it checks for a newer version. If there is one, a small notice offers the installer; run it and your settings, looks and presets stay. You can switch the check off in Settings, and look for updates by hand there too. See <a href="/releasy/changelog/" style="color:var(--acc2)">what changed in each version</a>.</p></details><details class="faq" name="faq"><summary>How long can a teaser be?</summary><p>A snippet can be as short as 3 seconds or as long as you like, with quick picks from 8 to 60 seconds. The YouTube 16:9 export uses the whole song, and a Spotify Canvas is a 3 to 8 second loop.</p></details><details class="faq" name="faq"><summary>Where is my work saved?</summary><p>Your titles, looks, snippets and plan are saved automatically. Files you load, such as your track, cover art and backgrounds, are not kept, so add them again next time. Presets keep most of them (not audio or video), so save one when you stop working.</p></details><details class="faq" name="faq"><summary>Can I plan the release itself?</summary><p>Yes. The Release Planner builds a post schedule with captions and hashtags. Save it as a .ics file for your calendar or a .csv for a spreadsheet.</p></details><details class="faq" name="faq"><summary>Is there a Mac version?</summary><p>Not yet. Windows comes first, and a Mac version is planned, with no date yet.</p></details><details class="faq" name="faq"><summary>Is Releasy connected to Instagram, TikTok, YouTube or Spotify?</summary><p>No. It is independent software. Those names only describe the video sizes and layouts Releasy can make.</p></details>
   </div>
 </div>
 
@@ -449,7 +693,7 @@ t=reduce?DUR-200:0;size();update();
 <div style="max-width:1200px;margin:0 auto;padding:72px 24px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:18px">
   <div class="u3">
     <h3 class="u2">System requirements</h3>
-    <p class="u1">Windows 10 or 11. Releasy uses the Microsoft Edge WebView2 runtime, which is already part of up-to-date Windows 10 and 11. If it is missing, the installer downloads it for you, so you need an internet connection once.</p>
+    <p class="u1">Windows 10 or 11, 64-bit. The installer is about 2.3 MB. Releasy uses the Microsoft Edge WebView2 runtime, which is already part of up-to-date Windows 10 and 11. If it is missing, the installer downloads it for you, so you need an internet connection once.</p>
   </div>
   <div class="u3">
     <h3 class="u2">Private by design</h3>
@@ -458,7 +702,7 @@ t=reduce?DUR-200:0;size();update();
   <div class="u3">
     <h3 class="u2">Found a bug or have an idea?</h3>
     <p class="u1">Tell me what is not working or what you would like to see. Copy the version info from Settings, then click the button below.</p>
-    <a class="btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSdpIYpbQYOx8YH9myFoswBg6jdVOEEJ9Xql0g29b8aD2SUXcg/viewform?usp=publish-editor" style="margin-top:6px;background:#3F5BF0;color:#FFFFFF;padding:12px 22px;border-radius:10px;font-weight:600;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;align-self:flex-start">Open the feedback form</a>
+    <a class="btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSdpIYpbQYOx8YH9myFoswBg6jdVOEEJ9Xql0g29b8aD2SUXcg/viewform?usp=publish-editor" style="margin-top:6px;background:var(--acc);color:#FFFFFF;padding:12px 22px;border-radius:10px;font-weight:600;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;align-self:flex-start">Open the feedback form</a>
   </div>
 </div>
 
@@ -472,18 +716,20 @@ t=reduce?DUR-200:0;size();update();
 <div class="betan" style="margin-top:10px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</div>
 </div>
 
+<div class="x-buybar" id="buyBar" aria-hidden="true"><div class="pr"><span class="d-on">€19.99</span><span class="d-off">€24.99</span><small>One-time purchase · Windows</small></div><button type="button" class="btn-main buy" tabindex="-1">Purchase</button></div>
 <!-- FOOTER -->
-<div style="border-top:1px solid #2A3147;background:#11141F">
-  <div style="max-width:1200px;margin:0 auto;padding:32px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;color:#A9B0C3;font-size:14px">
+<div style="border-top:1px solid var(--line);background:var(--bg2)">
+  <div style="max-width:1200px;margin:0 auto;padding:32px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;color:var(--mut);font-size:14px">
     <div style="flex:1 1 360px;min-width:0">&copy; Legendary Soft. All rights reserved.<br>Releasy is not affiliated with or endorsed by Instagram, TikTok, YouTube or Spotify. Their names only describe the video formats.</div>
     <div style="display:flex;flex-wrap:wrap;gap:8px 24px;align-items:flex-start">
       <!--footlinks-->
-      <a href="/releasy/documentation/" style="color:#A9B0C3">Documentation</a>
-      <a href="/releasy/privacy/" style="color:#A9B0C3">Privacy policy</a>
-      <a href="/releasy/terms/" style="color:#A9B0C3">Terms</a>
-      <a href="/releasy/refunds/" style="color:#A9B0C3">Refund policy</a>
-      <a href="/releasy/download/" style="color:#A9B0C3">Download</a>
-      <a href="/releasy/contact/" style="color:#A9B0C3">Contact</a>
+      <a href="/releasy/documentation/" style="color:var(--mut)">Documentation</a>
+      <a href="/releasy/changelog/" style="color:var(--mut)">Changelog</a>
+      <a href="/releasy/privacy/" style="color:var(--mut)">Privacy policy</a>
+      <a href="/releasy/terms/" style="color:var(--mut)">Terms</a>
+      <a href="/releasy/refunds/" style="color:var(--mut)">Refund policy</a>
+      <a href="/releasy/download/" style="color:var(--mut)">Download</a>
+      <a href="/releasy/contact/" style="color:var(--mut)">Contact</a>
     <!--/footlinks-->
     </div>
   </div>
@@ -533,6 +779,46 @@ t=reduce?DUR-200:0;size();update();
   function wake(){if(!raf&&vis)raf=requestAnimationFrame(step);}
   if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;wake();}).observe(el);
   wake();
+})();
+</script>
+<script>
+/* Clips play only while on screen (and not at all with reduced motion: then a click plays them). */
+(function(){
+  var vs=[].slice.call(document.querySelectorAll('video.av'));if(!vs.length)return;
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(calm){vs.forEach(function(v){v.controls=true;});return;}
+  if(!('IntersectionObserver' in window)){vs.forEach(function(v){v.autoplay=true;v.load();});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+    if(e.isIntersecting){if(v.preload!=='auto'){v.preload='auto';}var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}else v.pause();});},{rootMargin:'120px 0px',threshold:0.15});
+  vs.forEach(function(v){io.observe(v);});
+})();
+/* Look switcher: click a look to show it; it also steps through them on its own until you pick one. */
+(function(){
+  var st=document.getElementById('lkStage'),bs=document.getElementById('lkBtns');if(!st||!bs)return;
+  var imgs=[].slice.call(st.querySelectorAll('img')),btns=[].slice.call(bs.querySelectorAll('button')),cur=0,auto=!matchMedia('(prefers-reduced-motion:reduce)').matches,timer=0,vis=false;
+  function show(k){cur=k;imgs.forEach(function(im,i){if(i===k&&im.loading==='lazy')im.loading='eager';im.classList.toggle('on',i===k)});btns.forEach(function(b,i){b.setAttribute('aria-pressed',String(i===k))});}
+  btns.forEach(function(b,i){b.addEventListener('click',function(){auto=false;clearInterval(timer);show(i);});});
+  function tick(){if(auto&&vis)show((cur+1)%imgs.length);}
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)imgs.forEach(function(im){im.loading='eager'});},{rootMargin:'200px 0px'}).observe(st);
+  timer=setInterval(tick,2600);
+})();
+/* Phones: a buy bar slides up once the hero buttons are off screen, and hides again near the pricing box and the final button. */
+(function(){
+  var bar=document.getElementById('buyBar');if(!bar||!('IntersectionObserver' in window))return;
+  var watch=[].slice.call(document.querySelectorAll('.buy')).filter(function(b){return !bar.contains(b)}).concat([document.getElementById('pricing')]).filter(Boolean),seen=new Set();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)seen.add(e.target);else seen.delete(e.target);});
+    var on=seen.size===0&&window.scrollY>200;bar.classList.toggle('show',on);bar.setAttribute('aria-hidden',String(!on));var b=bar.querySelector('button');b.tabIndex=on?0:-1;});
+  watch.forEach(function(w){io.observe(w);});
+  addEventListener('scroll',function(){if(window.scrollY<=200){bar.classList.remove('show');bar.setAttribute('aria-hidden','true');}},{passive:true});
+})();
+/* Feature screenshots: a small tilt towards the mouse with the Overlay glare, while hovered. */
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!matchMedia('(hover:hover)').matches)return;
+  document.querySelectorAll('.tiltable').forEach(function(el){
+    el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      el.style.setProperty('--ry',(x*5).toFixed(2)+'deg');el.style.setProperty('--rx',(-y*4).toFixed(2)+'deg');el.style.setProperty('--gx',(50-x*80).toFixed(1)+'%');el.style.setProperty('--gy',(50-y*80).toFixed(1)+'%');});
+    el.addEventListener('pointerleave',function(){el.style.setProperty('--ry','0deg');el.style.setProperty('--rx','0deg');});
+  });
 })();
 </script>
 <dialog id="lb" aria-label="Screenshot"><img id="lbImg" alt=""></dialog>
@@ -624,7 +910,7 @@ t=reduce?DUR-200:0;size();update();
   function checkout(){
     try{
       if(!window.__paddleInit){Paddle.Initialize({token:TOKEN});window.__paddleInit=1;}
-      var o={items:[{priceId:PRICE,quantity:1}],settings:{displayMode:'overlay',theme:'dark',locale:'en',successUrl:location.origin+'/releasy/thank-you/'}};
+      var o={items:[{priceId:PRICE,quantity:1}],settings:{displayMode:'overlay',theme:(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark'),locale:'en',successUrl:location.origin+'/releasy/thank-you/'}};
       var c=code(); if(c) o.discountCode=c;
       Paddle.Checkout.open(o);
     }catch(e){say('Checkout did not load','The checkout could not be started. Please try again, or email support@legendaryhq.net.');}
@@ -638,10 +924,10 @@ t=reduce?DUR-200:0;size();update();
 })();
 </script>
 <style>
-#toTop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid #2A3147;background:rgba(21,25,38,.88);color:#A9B0C3;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s,background-color .2s,color .2s;z-index:50}
+#toTop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 88%,transparent);color:var(--mut);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s,background-color .2s,color .2s;z-index:50}
 #toTop.show{opacity:.85;visibility:visible;transform:none}
-#toTop:hover{opacity:1;background:#1E2436;color:#fff}
-#toTop:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
+#toTop:hover{opacity:1;background:var(--hover2);color:var(--fgs)}
+#toTop:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
 #toTop svg{width:18px;height:18px}
 @media (prefers-reduced-motion:reduce){#toTop{transition:none}}
 </style>
@@ -655,7 +941,7 @@ t=reduce?DUR-200:0;size();update();
 })();
 </script>
 <a id="piKey" aria-hidden="true" tabindex="-1" data-to="/releasy/praetorian/">&pi;</a>
-<style>#piKey{position:fixed;left:calc(max(2px,env(safe-area-inset-left,0px)) - 8px);bottom:calc(max(2px,env(safe-area-inset-bottom,0px)) - 8px);z-index:0;font:18px/1 Georgia,'Times New Roman',serif;color:rgba(255,255,255,0);padding:8px;cursor:default;text-decoration:none;user-select:none;-webkit-user-select:none}#piKey:hover{color:#fff}</style>
+<style>#piKey{position:fixed;left:calc(max(2px,env(safe-area-inset-left,0px)) - 8px);bottom:calc(max(2px,env(safe-area-inset-bottom,0px)) - 8px);z-index:0;font:18px/1 Georgia,'Times New Roman',serif;color:rgba(255,255,255,0);padding:8px;cursor:default;text-decoration:none;user-select:none;-webkit-user-select:none}#piKey:hover{color:var(--fgs)}</style>
 <script>(function(){var a=document.getElementById('piKey');a.addEventListener('click',function(e){e.preventDefault();if(e.ctrlKey&&e.shiftKey){location.href=a.getAttribute('data-to');}});a.addEventListener('auxclick',function(e){e.preventDefault();});})();</script>
 </body>
 </html>
