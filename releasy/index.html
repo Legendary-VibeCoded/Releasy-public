@@ -177,7 +177,7 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
 @media (prefers-reduced-motion:reduce){.x-arrow::before{animation:none;display:none}}
 .x-outs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end}
 .x-out{display:flex;flex-direction:column;gap:6px;font-size:12.5px;color:var(--mut);min-width:0}
-.x-out img{height:auto;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
+.x-out img,.x-out video{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#000}
 .x-out b{color:var(--fg);font-weight:600;font-size:13px}
 .x-out.yt{grid-column:span 2}
 .x-extra{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:6px}
@@ -332,16 +332,16 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
   </div>
   <div class="x-pkg">
     <div class="x-src">
-      <img src="media/art-card.webp" alt="Cover art for A Real Good Time by Legendary: a car on a rainy neon city street" width="420" height="420" loading="lazy">
-      <div class="x-file"><i aria-hidden="true">&#9835;</i><span><b>A Real Good Time.wav</b>your track + cover</span></div>
+      <img src="media/art-card.webp" alt="Cover art for Don't Know Where by Legendary: a girl on a forest path looking out over a valley" width="420" height="420" loading="lazy">
+      <div class="x-file"><i aria-hidden="true">&#9835;</i><span><b>Don't Know Where.wav</b>your track + cover</span></div>
     </div>
     <div class="x-arrow" aria-hidden="true"></div>
     <div class="x-outs">
-      <div class="x-out yt"><img src="media/fmt-yt.webp" alt="16:9 for YouTube" width="640" height="360" loading="lazy"><b>16:9</b>YouTube, full song</div>
-      <div class="x-out"><img src="media/fmt-reels.webp" alt="9:16 for Shorts, Reels and TikTok" width="270" height="480" loading="lazy"><b>9:16</b>Shorts, Reels, TikTok</div>
-      <div class="x-out"><img src="media/fmt-igfeed.webp" alt="4:5 Instagram feed" width="384" height="480" loading="lazy"><b>4:5</b>IG feed</div>
-      <div class="x-out"><img src="media/fmt-canvas.webp" alt="Spotify Canvas loop" width="270" height="480" loading="lazy"><b>Canvas</b>3 to 8 s loop</div>
-      <div class="x-out"><img src="media/fmt-custom.webp" alt="A custom 1:1 size" width="400" height="400" loading="lazy"><b>Custom</b>any ratio or size</div>
+      <div class="x-out yt"><video class="xsync" muted loop playsinline preload="none" poster="media/fmt-yt.webp" width="640" height="360" aria-label="16:9 for YouTube"><source src="media/fmt-yt.mp4" type="video/mp4"></video><b>16:9</b>YouTube, full song</div>
+      <div class="x-out"><video class="xsync" muted loop playsinline preload="none" poster="media/fmt-reels.webp" width="270" height="480" aria-label="9:16 for Shorts, Reels and TikTok"><source src="media/fmt-reels.mp4" type="video/mp4"></video><b>9:16</b>Shorts, Reels, TikTok</div>
+      <div class="x-out"><video class="xsync" muted loop playsinline preload="none" poster="media/fmt-igfeed.webp" width="384" height="480" aria-label="4:5 Instagram feed"><source src="media/fmt-igfeed.mp4" type="video/mp4"></video><b>4:5</b>IG feed</div>
+      <div class="x-out"><video class="xsync" muted loop playsinline preload="none" poster="media/fmt-canvas.webp" width="270" height="480" aria-label="Spotify Canvas loop"><source src="media/fmt-canvas.mp4" type="video/mp4"></video><b>Canvas</b>3 to 8 s loop</div>
+      <div class="x-out"><video class="xsync" muted loop playsinline preload="none" poster="media/fmt-custom.webp" width="400" height="400" aria-label="A custom 1:1 size"><source src="media/fmt-custom.mp4" type="video/mp4"></video><b>Custom</b>any ratio or size</div>
       <div class="x-extra">
         <div class="x-chip"><b>Captions and hashtags</b>Post copy written for every platform</div>
         <div class="x-chip"><b>Release schedule</b>Day by day, as .ics for your calendar or .csv</div>
@@ -959,5 +959,21 @@ t=reduce?DUR-200:0;size();update();
 <style>#piKey{position:fixed;left:calc(max(2px,env(safe-area-inset-left,0px)) - 8px);bottom:calc(max(2px,env(safe-area-inset-bottom,0px)) - 8px);z-index:0;font:18px/1 Georgia,'Times New Roman',serif;color:rgba(255,255,255,0);padding:8px;cursor:default;text-decoration:none;user-select:none;-webkit-user-select:none}#piKey:hover{color:var(--fgs)}</style>
 <script>(function(){var a=document.getElementById('piKey');a.addEventListener('click',function(e){e.preventDefault();if(e.ctrlKey&&e.shiftKey){location.href=a.getAttribute('data-to');}});a.addEventListener('auxclick',function(e){e.preventDefault();});})();</script>
 <script>(function(){var s=document.getElementById('siteTheme');if(!s)return;var c='dark';try{c=localStorage.getItem('releasy.siteTheme')||'dark'}catch(e){}s.value=c;s.addEventListener('change',function(){var v=s.value;if(v==='dark')document.documentElement.removeAttribute('data-st');else document.documentElement.setAttribute('data-st',v);try{localStorage.setItem('releasy.siteTheme',v)}catch(e){}})})();</script>
+<script>
+/* Diagram: the five format previews are the same 8 seconds of one project; they play together while on screen and stay in step */
+(function(){var vs=[].slice.call(document.querySelectorAll('video.xsync'));if(!vs.length)return;
+var m=vs[0],on=false,loaded=false,raf=0;
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function load(){if(loaded)return;loaded=true;vs.forEach(function(v){v.preload='auto';v.load();});}
+function ready(){return vs.every(function(v){return v.readyState>=3;});}
+function tick(){if(!on)return;var t=m.currentTime;vs.forEach(function(v){if(v!==m&&Math.abs(v.currentTime-t)>0.08&&Math.abs(v.currentTime-t)<7.9)v.currentTime=t;});raf=requestAnimationFrame(tick);}
+function start(){if(!on||still)return;if(!ready()){setTimeout(start,150);return;}var t=m.currentTime;vs.forEach(function(v){v.currentTime=t;var q=v.play();if(q&&q.catch)q.catch(function(){});});cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);}
+function stop(){cancelAnimationFrame(raf);vs.forEach(function(v){v.pause();});}
+if(still)return;
+if(!('IntersectionObserver' in window)){on=true;load();start();return;}
+new IntersectionObserver(function(es){var e=es[0];if(e.isIntersecting){on=true;load();start();}else{on=false;stop();}},{threshold:.2}).observe(document.querySelector('.x-outs'));
+document.addEventListener('visibilitychange',function(){if(document.hidden)stop();else start();});
+})();
+</script>
 </body>
 </html>

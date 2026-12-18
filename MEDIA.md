@@ -2,7 +2,7 @@
 
 Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (45 in total).
 
-The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project: *A Real Good Time* in the Shrink-wrapped look (plastic wrap 5, square cover, case stickers). Number 13 is the plain cover file (the input), and 14 to 18 are that same project rendered in each format.
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project, the same as the YouTube clip (number 12): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 13 is the plain cover file (the input); 14 to 18 are the same 8 seconds of that project in each format, playing in step on the page.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -48,11 +48,11 @@ Videos are silent MP4 (H.264). Each video has a poster picture with the same nam
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
 | 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram (the "Card" cover style has its own file, number 45) |
-| 14 | `media/fmt-yt.webp` | 16:9 (640 × 360) | 16:9 YouTube |
-| 15 | `media/fmt-reels.webp` | 9:16 (270 × 480) | 9:16 Shorts, Reels, TikTok |
-| 16 | `media/fmt-igfeed.webp` | 4:5 (384 × 480) | 4:5 IG feed |
-| 17 | `media/fmt-canvas.webp` | 9:16 (270 × 480) | Canvas |
-| 18 | `media/fmt-custom.webp` | 1:1 (400 × 400) | Custom |
+| 14 | `media/fmt-yt.mp4` + `.webp` | 16:9 (960 × 540) | 16:9 YouTube |
+| 15 | `media/fmt-reels.mp4` + `.webp` | 9:16 (360 × 640) | 9:16 Shorts, Reels, TikTok |
+| 16 | `media/fmt-igfeed.mp4` + `.webp` | 4:5 (432 × 540) | 4:5 IG feed |
+| 17 | `media/fmt-canvas.mp4` + `.webp` | 9:16 (360 × 640) | Canvas |
+| 18 | `media/fmt-custom.mp4` + `.webp` | 1:1 (540 × 540) | Custom |
 
 ### Pick a look (the look switcher)
 
