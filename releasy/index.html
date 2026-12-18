@@ -241,11 +241,17 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
 .x-lk button:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
 @media (max-width:760px){.x-looks{grid-template-columns:minmax(0,1fr)}.x-stage{max-width:300px;margin:0 auto;width:100%}.x-lk{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
 /* cover art styles */
-.x-arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-.x-art{margin:0;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--mut)}
-.x-art img,.x-art .vid{height:auto;width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
-.x-art b{color:var(--fg);font-weight:600}
-.x-art.new b::after{content:"Movement";margin-left:8px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc2);border:1px solid var(--acc2);border-radius:999px;padding:1px 7px;vertical-align:2px}
+.fs-wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
+.fs-stage{position:relative;width:100%;max-width:900px;aspect-ratio:138/100;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 26px 70px var(--shadow);background:#0f1116}
+.fs-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+.fs-stage img.on{opacity:1}
+.fs-names{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:900px}
+.fs-names button{all:unset;cursor:pointer;font-size:13.5px;color:var(--mut);padding:6px 12px;border-radius:999px;border:1px solid var(--line)}
+.fs-names button:hover{color:var(--fg);background:var(--hover)}
+.fs-names button[aria-pressed=true]{color:var(--fg);border-color:var(--acc2);background:var(--hover)}
+.fs-names button:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.fs-note{margin:0;max-width:44em;text-align:center;font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){.fs-stage img{transition:none}}
 /* backgrounds and stickers */
 .x-bgs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
 .x-bggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -427,7 +433,11 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
     <h2 class="h2">Ten ways to frame your cover.</h2>
     <p class="lead">From a clean card to a jewel case, a vinyl sleeve or a game cartridge. Then make it float, bounce to the beat or sway in 3D with a light glare.</p>
   </div>
-  <div class="x-arts"><figure class="x-art"><img src="media/art-style-card.webp" alt="Card cover art style" width="420" height="420" loading="lazy"><figcaption><b>Card</b></figcaption></figure><figure class="x-art"><img src="media/art-polaroid.webp" alt="Polaroid cover art style" width="420" height="420" loading="lazy"><figcaption><b>Polaroid</b></figcaption></figure><figure class="x-art"><img src="media/art-glow.webp" alt="Glow frame cover art style" width="420" height="420" loading="lazy"><figcaption><b>Glow frame</b></figcaption></figure><figure class="x-art"><img src="media/art-frame.webp" alt="Gallery frame cover art style" width="420" height="420" loading="lazy"><figcaption><b>Gallery frame</b></figcaption></figure><figure class="x-art"><img src="media/art-reflect.webp" alt="Reflection cover art style" width="420" height="420" loading="lazy"><figcaption><b>Reflection</b></figcaption></figure><figure class="x-art"><img src="media/art-vinyl.webp" alt="Vinyl and sleeve cover art style" width="420" height="420" loading="lazy"><figcaption><b>Vinyl and sleeve</b></figcaption></figure><figure class="x-art"><img src="media/art-case.webp" alt="Case / wrap cover art style" width="420" height="420" loading="lazy"><figcaption><b>Case / wrap</b></figcaption></figure><figure class="x-art"><img src="media/art-cd.webp" alt="CD cover art style" width="420" height="420" loading="lazy"><figcaption><b>CD</b></figcaption></figure><figure class="x-art"><img src="media/art-lp.webp" alt="LP record cover art style" width="420" height="420" loading="lazy"><figcaption><b>LP record</b></figcaption></figure><figure class="x-art"><img src="media/art-cart.webp" alt="Cartridge cover art style" width="420" height="420" loading="lazy"><figcaption><b>Cartridge</b></figcaption></figure><figure class="x-art new"><video class="vid av" muted loop playsinline preload="none" poster="media/art-sway3d.webp" aria-label="3D sway movement with a glare"><source src="media/art-sway3d.mp4" type="video/mp4"></video><figcaption><b>3D sway</b></figcaption></figure></div>
+  <div class="fs-wrap">
+    <div class="fs-stage" id="fsStage"><img src="media/fs-card-720.webp" srcset="media/fs-card-720.webp 720w, media/fs-card.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in the plain card" width="1380" height="1000" loading="lazy" class=on><img src="media/fs-glow-720.webp" srcset="media/fs-glow-720.webp 720w, media/fs-glow.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in a glowing edge" width="1380" height="1000" loading="lazy"><img src="media/fs-frame-720.webp" srcset="media/fs-frame-720.webp 720w, media/fs-frame.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in a gallery frame with a white mat" width="1380" height="1000" loading="lazy"><img src="media/fs-polaroid-720.webp" srcset="media/fs-polaroid-720.webp 720w, media/fs-polaroid.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in an instant photo" width="1380" height="1000" loading="lazy"><img src="media/fs-reflect-720.webp" srcset="media/fs-reflect-720.webp 720w, media/fs-reflect.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in a mirror reflection underneath" width="1380" height="1000" loading="lazy"><img src="media/fs-vinyl-720.webp" srcset="media/fs-vinyl-720.webp 720w, media/fs-vinyl.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in a record sliding out of the sleeve" width="1380" height="1000" loading="lazy"><img src="media/fs-case1-720.webp" srcset="media/fs-case1-720.webp 720w, media/fs-case1.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in a clear jewel case" width="1380" height="1000" loading="lazy"><img src="media/fs-wrap2-720.webp" srcset="media/fs-wrap2-720.webp 720w, media/fs-wrap2.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in shrink-wrap plastic" width="1380" height="1000" loading="lazy"><img src="media/fs-wrap8-720.webp" srcset="media/fs-wrap8-720.webp 720w, media/fs-wrap8.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in scratched plastic film" width="1380" height="1000" loading="lazy"><img src="media/fs-wrap5-720.webp" srcset="media/fs-wrap5-720.webp 720w, media/fs-wrap5.webp 1380w" sizes="(max-width:1000px) 94vw, 900px" alt="Rose At Twilight cover art in plastic wrap with stickers" width="1380" height="1000" loading="lazy"></div>
+    <div class="fs-names" id="fsBtns" role="group" aria-label="Frame styles"><button type="button" aria-pressed="true">Card</button><button type="button" aria-pressed="false">Glow frame</button><button type="button" aria-pressed="false">Gallery frame</button><button type="button" aria-pressed="false">Polaroid</button><button type="button" aria-pressed="false">Reflection</button><button type="button" aria-pressed="false">Vinyl and sleeve</button><button type="button" aria-pressed="false">Jewel case</button><button type="button" aria-pressed="false">Plastic wrap</button><button type="button" aria-pressed="false">Scratched film</button><button type="button" aria-pressed="false">Wrap and stickers</button></div>
+    <p class="fs-note">The cover stays put while the frame changes around it. CD, LP record and cartridge turn the art into a disc or a label, so they are not in this loop.</p>
+  </div>
 </div>
 
 <!-- BACKGROUNDS AND STICKERS -->
@@ -853,6 +863,15 @@ t=reduce?DUR-200:0;size();update();
   var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
     if(e.isIntersecting){if(v.preload!=='auto'){v.preload='auto';}var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}else v.pause();});},{rootMargin:'120px 0px',threshold:0.15});
   vs.forEach(function(v){io.observe(v);});
+})();
+/* Frame styles: the cover stays still while the frame around it changes; click a name to pick one. */
+(function(){
+  var st=document.getElementById('fsStage'),bs=document.getElementById('fsBtns');if(!st||!bs)return;
+  var imgs=[].slice.call(st.querySelectorAll('img')),btns=[].slice.call(bs.querySelectorAll('button')),cur=0,auto=!matchMedia('(prefers-reduced-motion:reduce)').matches,vis=false,timer=0;
+  function show(k){cur=k;imgs.forEach(function(im,i){im.classList.toggle('on',i===k)});btns.forEach(function(b,i){b.setAttribute('aria-pressed',String(i===k))});}
+  btns.forEach(function(b,i){b.addEventListener('click',function(){auto=false;clearInterval(timer);show(i);});});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)imgs.forEach(function(im){im.loading='eager'});},{rootMargin:'300px 0px'}).observe(st);
+  timer=setInterval(function(){if(auto&&vis)show((cur+1)%imgs.length);},2400);
 })();
 /* Look switcher: click a look to show it; it also steps through them on its own until you pick one. */
 (function(){
