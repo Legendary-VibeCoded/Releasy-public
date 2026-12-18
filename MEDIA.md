@@ -1,8 +1,8 @@
 # Website media: screenshots and videos
 
-Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (36 in total).
+Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (29 in total).
 
-The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 36) are placeholder lines, not the real lyrics. The diagram (numbers 11 to 16) uses one project, the same as the YouTube clip (number 10): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 11 is the plain cover file (the input); 12 to 16 are the same 8 seconds of that project in each format, playing in step on the page.
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 29) are placeholder lines, not the real lyrics. The diagram (numbers 11 to 16) uses one project, the same as the YouTube clip (number 10): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 11 is the plain cover file (the input); 12 to 16 are the same 8 seconds of that project in each format, playing in step on the page.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -80,23 +80,11 @@ Frames, in order (files `media/fs-rose-<name>.webp` and `media/fs-dkw2-<name>.we
 | 27 | `media/fsbg-rose.mp4` + `.webp` | Background loop, pink and plum, 8 s |
 | 28 | `media/fsbg-dkw2.mp4` + `.webp` | Background loop, teal, 8 s |
 
-### Backgrounds and stickers
-
-| # | File | Shape | Where it shows |
-|---|------|-------|----------------|
-| 29 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
-| 30 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
-| 31 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
-| 32 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
-| 33 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
-| 34 | `media/bg-waves.mp4` + `.webp` | square | Waves |
-| 35 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
-
 ### Lyrics
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 36 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
+| 29 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
 
 ## Making the smaller screenshot copies
 
