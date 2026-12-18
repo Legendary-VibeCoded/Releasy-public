@@ -1,6 +1,8 @@
 # Website media: screenshots and videos
 
-Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (44 in total).
+Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (45 in total).
+
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) still uses the older Afterglow sample on purpose: it shows one input turning into every output.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -15,13 +17,13 @@ When you swap a screenshot, make those two again too (see the end of this file),
 
 | # | File | Where it shows |
 |---|------|----------------|
-| 1 | `img/looks-v5.webp` | Hero (the 3D tilting screenshot at the top), and the tour, step 3 "Choose a look" |
-| 2 | `img/editor-v5.webp` | "Check every format" (See it in action), and the tour, steps 1 and 2 |
-| 3 | `img/lyrics-v5.webp` | "Time your lyrics" (See it in action), and the tour, step 6 |
-| 4 | `img/planner-v5.webp` | "Plan the whole rollout" (See it in action), and the tour, step 7 |
-| 5 | `img/export-v5.webp` | "Export everything in one go" (See it in action), and the tour, step 8 |
-| 6 | `img/tour-oled-v5.webp` | The tour, step 4 "Switch formats" (OLED theme, 4:5 format) |
-| 7 | `img/tour-look-v5.webp` | The tour, step 5 "Match your mood" |
+| 1 | `img/looks-v6.webp` | Hero (the 3D tilting screenshot at the top), and the tour, step 3 "Choose a look". Shows: Dark theme, *Rose At Twilight*, Gold record look. |
+| 2 | `img/editor-v6.webp` | "Check every format" (See it in action), and the tour, steps 1 and 2. Shows: Sunset theme, *A Real Good Time* in plastic wrap 5 with case stickers, 16:9. |
+| 3 | `img/lyrics-v6.webp` | "Time your lyrics" (See it in action), and the tour, step 6. Shows: Light theme, *Don't Know Where*. |
+| 4 | `img/planner-v6.webp` | "Plan the whole rollout" (See it in action), and the tour, step 7. Shows: Forest theme, *Like It Was Yesterday*. |
+| 5 | `img/export-v6.webp` | "Export everything in one go" (See it in action), and the tour, step 8. Shows: Rose theme, *Rose At Twilight*. |
+| 6 | `img/tour-oled-v6.webp` | The tour, step 4 "Switch formats" (OLED theme, 4:5 format). Shows: *Don't Know Where* (forest cover), dots in mixed shapes with audio delay. |
+| 7 | `img/tour-look-v6.webp` | The tour, step 5 "Match your mood". Shows: Lavender fields theme, *Like It Was Yesterday* on a CD, 16:9. |
 
 The tour zooms into and highlights parts of screenshots 1 to 7. Those spots are numbers in `releasy/index.html`
 (search for `var S=[`): `v` is the point it zooms to and `h` the highlight boxes, as x, y, width, height in 1442 × 932 pixels
@@ -45,7 +47,7 @@ Videos are silent MP4 (H.264). Each video has a poster picture with the same nam
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram, and "Card" under cover styles |
+| 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram (the "Card" cover style has its own file, number 45) |
 | 14 | `media/fmt-yt.webp` | 16:9 (640 × 360) | 16:9 YouTube |
 | 15 | `media/fmt-reels.webp` | 9:16 (270 × 480) | 9:16 Shorts, Reels, TikTok |
 | 16 | `media/fmt-igfeed.webp` | 4:5 (384 × 480) | 4:5 IG feed |
@@ -73,7 +75,7 @@ Square, 420 × 420.
 
 | # | File | Style |
 |---|------|-------|
-| (13) | `media/art-card.webp` | Card (shared with the diagram) |
+| 45 | `media/art-style-card.webp` | Card |
 | 27 | `media/art-polaroid.webp` | Polaroid |
 | 28 | `media/art-glow.webp` | Glow frame |
 | 29 | `media/art-frame.webp` | Gallery frame |
@@ -108,7 +110,7 @@ Square, 420 × 420.
 With Python and Pillow installed, run this in the `releasy/img` folder (change the name):
 
 ```
-python -c "from PIL import Image; n='looks-v5'; im=Image.open(n+'.webp').convert('RGB'); [im.resize((w,round(w*932/1442)),Image.LANCZOS).save(n+'-%d.webp'%w,quality=84) for w in (720,1442)]"
+python -c "from PIL import Image; n='looks-v6'; im=Image.open(n+'.webp').convert('RGB'); [im.resize((w,round(w*932/1442)),Image.LANCZOS).save(n+'-%d.webp'%w,quality=84) for w in (720,1442)]"
 ```
 
 A video's poster can be its first frame:
