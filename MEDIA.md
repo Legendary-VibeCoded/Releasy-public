@@ -1,8 +1,8 @@
 # Website media: screenshots and videos
 
-Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (44 in total).
+Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (38 in total).
 
-The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 44) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project, the same as the YouTube clip (number 12): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 13 is the plain cover file (the input); 14 to 18 are the same 8 seconds of that project in each format, playing in step on the page.
+The screenshots and clips use four songs by Legendary: *Don't Know Where* (two covers), *Rose At Twilight*, *A Real Good Time* and *Like It Was Yesterday*. The audio behind the waveforms is a stand-in, and the lyrics in the Lyrics screenshot and clip (numbers 3 and 38) are placeholder lines, not the real lyrics. The diagram (numbers 13 to 18) uses one project, the same as the YouTube clip (number 12): *Don't Know Where* with the forest cover in the Night drive look, dots in mixed shapes (sparkle, cross, heart, crown) with the audio delay at 80. Number 13 is the plain cover file (the input); 14 to 18 are the same 8 seconds of that project in each format, playing in step on the page.
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -71,38 +71,34 @@ Each picture shows twice: big on the left and as a button. 9:16, 540 × 960. The
 
 ### Ten ways to frame your cover
 
-One stage that steps through the frames (about every 2.4 s, or by clicking a name). Rose At Twilight stays in exactly the same place and size in every picture; only the frame around it changes. Each picture was rendered by the app on a black and a white background, cut out, scaled so the art matches the plain card, and placed on one shared dark background. CD, LP record and cartridge are left out because they turn or crop the art. Landscape, 1380 × 1000 (plus a 720 wide copy, `-720`).
+Two stages side by side: Rose At Twilight (left) and Don't Know Where (right, the alt cover). Each cover stays in the same place and size while the frame around it changes every second (the right stage starts nine frames later, so the two never show the same frame). The frames are see-through pictures (1000 × 850, with transparency), rendered by the app on black and on white, cut out and scaled so the art matches the plain card. Behind them a looping background, also rendered by the app: the Dots pattern with mixed custom shapes (4-point stars, plus signs, hearts, crowns), audio delay 80, in the cover's colours. The cartridge is left out because it crops the art into a label.
 
-| # | File | Frame |
-|---|------|-------|
-| 27 | `media/fs-card.webp` + `-720` | Card |
-| 28 | `media/fs-glow.webp` + `-720` | Glow frame |
-| 29 | `media/fs-frame.webp` + `-720` | Gallery frame |
-| 30 | `media/fs-polaroid.webp` + `-720` | Polaroid |
-| 31 | `media/fs-reflect.webp` + `-720` | Reflection |
-| 32 | `media/fs-vinyl.webp` + `-720` | Vinyl and sleeve |
-| 33 | `media/fs-case1.webp` + `-720` | Jewel case (Case 1, no disc) |
-| 34 | `media/fs-wrap2.webp` + `-720` | Plastic wrap (Wrap 2) |
-| 35 | `media/fs-wrap8.webp` + `-720` | Scratched film (Wrap 8) |
-| 36 | `media/fs-wrap5.webp` + `-720` | Wrap and stickers (Wrap 5, NEW, $9.80, HOT!) |
+Frames, in order (files `media/fs-rose-<name>.webp` and `media/fs-dkw2-<name>.webp`): card, glow, framegold, polaroidtxt, reflect, vinyl, case1, cd, wrap2, wrap5s, frame, glowgold, vinylcd, wrap8, polaroid, frameblack, wrap3s, wrap1 (Card, Glow frame, Gallery frame gold, Polaroid with a caption, Reflection, Vinyl and sleeve, Jewel case, CD, Plastic wrap, Wrap and stickers, Gallery frame, Glow frame gold, CD and sleeve, Scratched film, Polaroid, Gallery frame black, Wrap and labels, Crinkled wrap).
+
+| # | File | What |
+|---|------|------|
+| 27 | `media/fs-rose-*.webp` (18 files) | Rose At Twilight in each frame |
+| 28 | `media/fs-dkw2-*.webp` (18 files) | Don't Know Where (alt cover) in each frame |
+| 29 | `media/fsbg-rose.mp4` + `.webp` | Background loop, pink and plum, 8 s |
+| 30 | `media/fsbg-dkw2.mp4` + `.webp` | Background loop, teal, 8 s |
 
 ### Backgrounds and stickers
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 37 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
-| 38 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
-| 39 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
-| 40 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
-| 41 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
-| 42 | `media/bg-waves.mp4` + `.webp` | square | Waves |
-| 43 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
+| 31 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
+| 32 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
+| 33 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
+| 34 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
+| 35 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
+| 36 | `media/bg-waves.mp4` + `.webp` | square | Waves |
+| 37 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
 
 ### Lyrics
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 44 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
+| 38 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
 
 ## Making the smaller screenshot copies
 
