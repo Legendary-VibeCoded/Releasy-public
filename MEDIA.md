@@ -1,6 +1,6 @@
 # Website media: screenshots and videos
 
-Every picture and video on the Releasy landing page (`releasy/index.html`), numbered.
+Every picture and video on the Releasy landing page (`releasy/index.html`), numbered (44 in total).
 To swap one, replace the file with a new one **of the same name and shape** (the aspect ratio in the list),
 or give it a new name and change that name in `releasy/index.html` (search for the file name).
 A new name is the safer choice: browsers may keep showing the old file from their cache.
@@ -15,13 +15,13 @@ When you swap a screenshot, make those two again too (see the end of this file),
 
 | # | File | Where it shows |
 |---|------|----------------|
-| 1 | `img/looks-v4.webp` | Hero (the 3D tilting screenshot at the top), and the tour, step 3 "Choose a look" |
-| 2 | `img/editor-v4.webp` | "Check every format" (See it in action), and the tour, steps 1 and 2 |
-| 3 | `img/lyrics-v4.webp` | "Time your lyrics" (See it in action), and the tour, step 6 |
-| 4 | `img/planner-v4.webp` | "Plan the whole rollout" (See it in action), and the tour, step 7 |
-| 5 | `img/export-v4.webp` | "Export everything in one go" (See it in action), and the tour, step 8 |
-| 6 | `img/tour-oled-v4.webp` | The tour, step 4 "Switch formats" |
-| 7 | `img/tour-look-v4.webp` | The tour, step 5 "Match your mood" |
+| 1 | `img/looks-v5.webp` | Hero (the 3D tilting screenshot at the top), and the tour, step 3 "Choose a look" |
+| 2 | `img/editor-v5.webp` | "Check every format" (See it in action), and the tour, steps 1 and 2 |
+| 3 | `img/lyrics-v5.webp` | "Time your lyrics" (See it in action), and the tour, step 6 |
+| 4 | `img/planner-v5.webp` | "Plan the whole rollout" (See it in action), and the tour, step 7 |
+| 5 | `img/export-v5.webp` | "Export everything in one go" (See it in action), and the tour, step 8 |
+| 6 | `img/tour-oled-v5.webp` | The tour, step 4 "Switch formats" (OLED theme, 4:5 format) |
+| 7 | `img/tour-look-v5.webp` | The tour, step 5 "Match your mood" |
 
 The tour zooms into and highlights parts of screenshots 1 to 7. Those spots are numbers in `releasy/index.html`
 (search for `var S=[`): `v` is the point it zooms to and `h` the highlight boxes, as x, y, width, height in 1442 × 932 pixels
@@ -35,23 +35,22 @@ Videos are silent MP4 (H.264). Each video has a poster picture with the same nam
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 8 | `media/sc-reels.mp4` + `.webp` | 9:16 (540 × 960) | Instagram Reels clip |
-| 9 | `media/sc-shorts.mp4` + `.webp` | 9:16 | YouTube Shorts clip |
-| 10 | `media/sc-tiktok.mp4` + `.webp` | 9:16 | TikTok clip |
-| 11 | `media/sc-canvas.mp4` + `.webp` | 9:16 | Spotify Canvas clip |
+| 8 | `media/sc-reels.mp4` + `.webp` | 9:16 (540 × 960) | 9:16 clip (Shorts, Reels, TikTok) |
+| 9 | `media/sc-igfeed.mp4` + `.webp` | 4:5 (540 × 676) | 4:5 Instagram feed clip |
+| 10 | `media/sc-canvas.mp4` + `.webp` | 9:16 (540 × 960) | Spotify Canvas clip |
+| 11 | `media/sc-custom.mp4` + `.webp` | 1:1 (540 × 540) | Custom size clip |
 | 12 | `media/sc-yt.mp4` + `.webp` | 16:9 (960 × 540) | "And the full song for YouTube" |
 
 ### One track in, a whole release package out
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram, and "Card" under cover styles (#25) |
-| 14 | `media/fmt-yt.webp` | 16:9 (640 × 360) | YouTube |
-| 15 | `media/fmt-shorts.webp` | 9:16 (270 × 480) | Shorts |
-| 16 | `media/fmt-reels.webp` | 9:16 | Reels |
-| 17 | `media/fmt-igfeed.webp` | 4:5 (384 × 480) | IG feed |
-| 18 | `media/fmt-tiktok.webp` | 9:16 | TikTok |
-| 19 | `media/fmt-canvas.webp` | 9:16 | Canvas |
+| 13 | `media/art-card.webp` | square (420 × 420) | The cover on the left of the diagram, and "Card" under cover styles |
+| 14 | `media/fmt-yt.webp` | 16:9 (640 × 360) | 16:9 YouTube |
+| 15 | `media/fmt-reels.webp` | 9:16 (270 × 480) | 9:16 Shorts, Reels, TikTok |
+| 16 | `media/fmt-igfeed.webp` | 4:5 (384 × 480) | 4:5 IG feed |
+| 17 | `media/fmt-canvas.webp` | 9:16 (270 × 480) | Canvas |
+| 18 | `media/fmt-custom.webp` | 1:1 (400 × 400) | Custom |
 
 ### Pick a look (the look switcher)
 
@@ -59,14 +58,14 @@ Each picture shows twice: big on the left and as a button. 9:16, 540 × 960. The
 
 | # | File | Look |
 |---|------|------|
-| 20 | `media/look-0.webp` | Night drive |
-| 21 | `media/look-12.webp` | Hyperdrive |
-| 22 | `media/look-4.webp` | Sparkle grid |
-| 23 | `media/look-9.webp` | Royal |
-| 24 | `media/look-8.webp` | Neon outline |
-| 25 | `media/look-1.webp` | Jewel case |
-| 26 | `media/look-5.webp` | Heartbeat |
-| 27 | `media/look-15.webp` | Sunset CD |
+| 19 | `media/look-0.webp` | Night drive |
+| 20 | `media/look-12.webp` | Hyperdrive |
+| 21 | `media/look-4.webp` | Sparkle grid |
+| 22 | `media/look-9.webp` | Royal |
+| 23 | `media/look-8.webp` | Neon outline |
+| 24 | `media/look-1.webp` | Jewel case |
+| 25 | `media/look-5.webp` | Heartbeat |
+| 26 | `media/look-15.webp` | Sunset CD |
 
 ### Ten ways to frame your cover
 
@@ -75,41 +74,41 @@ Square, 420 × 420.
 | # | File | Style |
 |---|------|-------|
 | (13) | `media/art-card.webp` | Card (shared with the diagram) |
-| 28 | `media/art-polaroid.webp` | Polaroid |
-| 29 | `media/art-glow.webp` | Glow frame |
-| 30 | `media/art-frame.webp` | Gallery frame |
-| 31 | `media/art-reflect.webp` | Reflection |
-| 32 | `media/art-vinyl.webp` | Vinyl and sleeve |
-| 33 | `media/art-case.webp` | Case / wrap |
-| 34 | `media/art-cd.webp` | CD |
-| 35 | `media/art-lp.webp` | LP record |
-| 36 | `media/art-cart.webp` | Cartridge |
-| 37 | `media/art-sway3d.mp4` + `.webp` | 3D sway (video) |
+| 27 | `media/art-polaroid.webp` | Polaroid |
+| 28 | `media/art-glow.webp` | Glow frame |
+| 29 | `media/art-frame.webp` | Gallery frame |
+| 30 | `media/art-reflect.webp` | Reflection |
+| 31 | `media/art-vinyl.webp` | Vinyl and sleeve |
+| 32 | `media/art-case.webp` | Case / wrap |
+| 33 | `media/art-cd.webp` | CD |
+| 34 | `media/art-lp.webp` | LP record |
+| 35 | `media/art-cart.webp` | Cartridge |
+| 36 | `media/art-sway3d.mp4` + `.webp` | 3D sway (video) |
 
 ### Backgrounds and stickers
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 38 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
-| 39 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
-| 40 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
-| 41 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
-| 42 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
-| 43 | `media/bg-waves.mp4` + `.webp` | square | Waves |
-| 44 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
+| 37 | `media/bg-stars.mp4` + `.webp` | square (360 × 360) | Starfield warp |
+| 38 | `media/bg-halftone.mp4` + `.webp` | square | Halftone pulse |
+| 39 | `media/bg-rays.mp4` + `.webp` | square | Light rays |
+| 40 | `media/bg-ripples.mp4` + `.webp` | square | Ripples |
+| 41 | `media/bg-plasma.mp4` + `.webp` | square | Plasma |
+| 42 | `media/bg-waves.mp4` + `.webp` | square | Waves |
+| 43 | `media/stickers.webp` | 9:16 (540 × 960) | "Stickers, tinted to match" |
 
 ### Lyrics
 
 | # | File | Shape | Where it shows |
 |---|------|-------|----------------|
-| 45 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
+| 44 | `media/lyrics.mp4` + `.webp` | 16:9 (960 × 540) | "Lyrics, right on the beat" |
 
 ## Making the smaller screenshot copies
 
 With Python and Pillow installed, run this in the `releasy/img` folder (change the name):
 
 ```
-python -c "from PIL import Image; n='looks-v4'; im=Image.open(n+'.webp').convert('RGB'); [im.resize((w,round(w*932/1442)),Image.LANCZOS).save(n+'-%d.webp'%w,quality=84) for w in (720,1442)]"
+python -c "from PIL import Image; n='looks-v5'; im=Image.open(n+'.webp').convert('RGB'); [im.resize((w,round(w*932/1442)),Image.LANCZOS).save(n+'-%d.webp'%w,quality=84) for w in (720,1442)]"
 ```
 
 A video's poster can be its first frame:
