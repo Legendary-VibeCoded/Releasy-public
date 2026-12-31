@@ -4,7 +4,7 @@
 <script>try{var _t=localStorage.getItem('releasy.siteTheme');if(_t&&_t!=='dark')document.documentElement.setAttribute('data-st',_t)}catch(e){}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RELEASY 1.5.0 | Make making reels for releases real easy!</title>
+<title>RELEASY 1.6.0 | Make making reels for releases real easy!</title>
 <meta name="description" content="Releasy turns a track into teaser videos for YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and more, plus captions, hashtags and a release schedule.">
 <link rel="canonical" href="https://legendaryhq.net/releasy/">
 <link rel="icon" type="image/png" sizes="32x32" href="/releasy/icons/favicon-32.png">
@@ -155,14 +155,6 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
 .u20{display:flex;flex-wrap:wrap;gap:18px}
 .u21{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:14px}
 .u22{color:var(--mut);font-size:14px}
-.d-off{display:none}
-.dealOver .d-on{display:none!important}
-.dealOver .d-off{display:inline}
-.dealOver .d-off.blk{display:block}
-/* after the launch countdown: the timer stays at 0 and the offer runs on as an extended flash sale (same price) */
-.x-on{display:none}
-.dealExt .x-on{display:inline}
-.dealExt .x-off{display:none!important}
 
 /* ---------- new sections (showcase, package, looks, cover styles, backgrounds, lyrics, compare, buy bar) ---------- */
 .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);font-weight:600;margin-bottom:12px}
@@ -298,7 +290,6 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
 </style>
 <link rel="preload" as="image" href="img/looks-v6-1442.webp" imagesrcset="img/looks-v6-720.webp 720w, img/looks-v6-1442.webp 1442w, img/looks-v6.webp 2884w" imagesizes="(max-width:1200px) 94vw, 1100px">
 <script src="/releasy/icons/glare.js" defer></script>
-<script>try{if(Date.now()>=new Date(2027,0,1,0,0,0).getTime())document.documentElement.className+=" dealExt"}catch(e){}</script>
 </head>
 <body>
 
@@ -309,7 +300,7 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
 <div style="max-width:1200px;margin:0 auto;padding:22px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
   <a href="/releasy/" style="display:flex;align-items:center;gap:12px;color:var(--fg);font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;line-height:36.3px">
     <span class="lg"><img src="/releasy/icons/logo-96.png" width="34" height="34" alt="Releasy logo" class="u5"></span>
-    Releasy<span class="brand-ver">v1.5.0</span>
+    Releasy<span class="brand-ver">v1.6.0</span>
   </a>
   <nav class="nav" style="display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;font-size:15px"><!--menu-->
     <a href="#features" style="color:var(--mut)">Features</a>
@@ -330,11 +321,11 @@ dialog#nosale button:focus-visible{outline:2px solid var(--acc2);outline-offset:
     <h1 class="hero-h">Your whole release rollout,<br> from one track.</h1>
     <p class="hero-p">Releasy turns a song into teaser videos for YouTube, YouTube Shorts, Instagram Reels, Instagram Feed, TikTok and Spotify Canvas, plus captions, hashtags and a release schedule. Design the look once, export everything in one go.</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center">
-      <button type="button" class="btn-main buy" style="padding:14px 26px">Purchase · <span class="d-on">€19.99</span><span class="d-off">€24.99</span></button>
+      <button type="button" class="btn-main buy" style="padding:14px 26px">Purchase · €24.99</button>
       <a class="btn-ghost" href="#how" style="border:1px solid var(--line);color:var(--fg);padding:14px 26px;border-radius:10px;font-weight:500;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">See how it works</a>
     </div>
     <div class="dc" style="--dg:24px"><div class="dc-in"><button type="button" class="dc-t" aria-expanded="false">Have a discount code?</button><span class="dc-f" hidden><input type="text" class="dc-i" placeholder="Discount code" aria-label="Discount code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></span></div></div>
-    <div class="d-on" style="font-size:14px;color:var(--gold);font-weight:600">&#9733; Founder&rsquo;s price: <span style="white-space:nowrap">€19.99 <s style="color:var(--mut2);font-weight:500">€24.99</s></span> <span style="font-weight:500">· <span class="x-off">launch offer, ends New Year&rsquo;s Eve</span><span class="x-on">extended flash sale</span></span> <span class="dealHero" style="font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap" hidden>· <span class="dealT"></span><span class="x-off"> left</span></span></div>
+    
     <div class="hero-facts"><div class="u15">Everything runs on your own computer. No accounts, nothing uploaded.</div>
     <div class="sysline"><span>Windows 10 and 11, 64-bit</span><span>2.3 MB installer</span><span>Tells you when an update is out</span></div></div>
   </div>
@@ -627,7 +618,7 @@ t=reduce?DUR-200:0;size();update();
   <div class="x-cmp"><table>
     <thead><tr><th scope="col"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Feature</span></th><th scope="col" class="us">Releasy</th><th scope="col">A video editor, by hand</th><th scope="col">Online teaser tools (typical)</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Price</th><td class="us">One time, <span class="d-on">€19.99</span><span class="d-off">€24.99</span></td><td>Your editor, plus your evenings</td><td>Monthly subscription</td></tr>
+      <tr><th scope="row">Price</th><td class="us">One time, €24.99</td><td>Your editor, plus your evenings</td><td>Monthly subscription</td></tr>
       <tr><th scope="row">Every format from one design</th><td class="us"><span class="ok">&#10003;</span> Every format, one export</td><td><span class="no">&#10007;</span> Rebuild each size</td><td>Often</td></tr>
       <tr><th scope="row">Your music stays on your computer</th><td class="us"><span class="ok">&#10003;</span></td><td><span class="ok">&#10003;</span></td><td><span class="no">&#10007;</span> Uploaded</td></tr>
       <tr><th scope="row">Works offline</th><td class="us"><span class="ok">&#10003;</span></td><td>Depends</td><td><span class="no">&#10007;</span></td></tr>
@@ -655,14 +646,14 @@ t=reduce?DUR-200:0;size();update();
       </ul>
     </div>
     <div style="flex:1 1 300px;min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px;align-items:flex-start">
-      <div class="d-on" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,200,50,.12);border:1px solid rgba(255,200,50,.45);color:var(--gold);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase">&#9733; Founder&rsquo;s price</div>
+      
       <div style="display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px">
-        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:52px;line-height:1"><span class="d-on">€19.99</span><span class="d-off">€24.99</span></div>
-        <div class="d-on" style="font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:24px;color:var(--mut2);text-decoration:line-through;text-decoration-thickness:2px"><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Regular price </span>€24.99</div>
+        <div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:52px;line-height:1">€24.99</div>
+        
       </div>
-      <div class="d-on" style="color:var(--gold);font-size:14px;font-weight:600">Save €5 (20% off) · <span class="x-off">Launch offer ends New Year&rsquo;s Eve</span><span class="x-on">Extended flash sale</span></div>
-      <div id="dealClock" class="d-on" style="color:var(--gold);font-size:14px;font-variant-numeric:tabular-nums" hidden><span class="x-off">Offer ends in </span><span class="x-on">Launch offer timer: </span><b class="dealT" style="font-weight:600"></b></div>
-      <div class="u22 d-off blk">One-time purchase · no account · 7-day free trial</div>
+      
+      
+      <div class="u22">One-time purchase · no account · 7-day free trial</div>
       <div class="u22">Euros, one time. Price includes VAT.</div>
       <button type="button" class="btn-main buy" style="padding:14px 26px;width:100%;justify-content:center">Purchase</button>
       <div class="dc" style="--dg:16px"><div class="dc-in"><button type="button" class="dc-t" aria-expanded="false">Have a discount code?</button><span class="dc-f" hidden><input type="text" class="dc-i" placeholder="Discount code" aria-label="Discount code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></span></div></div>
@@ -750,14 +741,14 @@ t=reduce?DUR-200:0;size();update();
 <!-- FINAL CTA -->
 <div style="max-width:1200px;margin:0 auto;padding:72px 24px 96px;box-sizing:border-box;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px">
   <h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance;max-width:16em">Your next release deserves a better rollout.</h2>
-  <button type="button" class="btn-main buy" style="padding:14px 30px">Purchase · <span class="d-on">€19.99</span><span class="d-off">€24.99</span></button>
-  <div class="u15 d-off blk">One-time purchase · 7-day free trial · no account</div>
-  <div class="u15 d-on">Founder&rsquo;s price, normally <s>€24.99</s> · <span class="x-off">launch offer ends New Year&rsquo;s Eve</span><span class="x-on">extended flash sale</span></div>
+  <button type="button" class="btn-main buy" style="padding:14px 30px">Purchase · €24.99</button>
+  <div class="u15">One-time purchase · 7-day free trial · no account</div>
+  
 <div class="dc" style="--dg:20px"><div class="dc-in"><button type="button" class="dc-t" aria-expanded="false">Have a discount code?</button><span class="dc-f" hidden><input type="text" class="dc-i" placeholder="Discount code" aria-label="Discount code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40"></span></div></div>
 <div class="betan" style="margin-top:10px">Releasy is still in <b>beta</b>, so some errors might be expected. You can report them from Settings &rarr; Beta in the app.</div>
 </div>
 
-<div class="x-buybar" id="buyBar" aria-hidden="true"><div class="pr"><span class="d-on">€19.99</span><span class="d-off">€24.99</span><small>One-time purchase · Windows</small></div><button type="button" class="btn-main buy" tabindex="-1">Purchase</button></div>
+<div class="x-buybar" id="buyBar" aria-hidden="true"><div class="pr">€24.99<small>One-time purchase · Windows</small></div><button type="button" class="btn-main buy" tabindex="-1">Purchase</button></div>
 <!-- FOOTER -->
 <div style="border-top:1px solid var(--line);background:var(--bg2)">
   <div style="max-width:1200px;margin:0 auto;padding:32px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;color:var(--mut);font-size:14px">
@@ -891,24 +882,6 @@ t=reduce?DUR-200:0;size();update();
     if(lb.showModal)lb.showModal();else window.open(im.src);
   });});
   lb.addEventListener('click',function(){lb.close();});
-})();
-</script>
-<script>
-(function(){
-  var end=new Date(2027,0,1,0,0,0).getTime(), box=document.getElementById('dealClock'), outs=document.querySelectorAll('.dealT'), heroes=document.querySelectorAll('.dealHero');
-  if(!box||!outs.length) return;
-  function p(n){return n<10?'0'+n:''+n;}
-  function tick(){
-    var ms=end-Date.now();
-    // past the launch countdown: the timer stays at 0 and the offer carries on as an extended flash sale
-    if(ms<=0){outs.forEach(function(e){e.textContent='0d 00h 00m 00s';});box.hidden=false;heroes.forEach(function(e){e.hidden=false;});if(!/\bdealExt\b/.test(document.documentElement.className))document.documentElement.className+=' dealExt';return;}
-    var s=Math.floor(ms/1000), d=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60);
-    var txt=d+'d '+p(h)+'h '+p(m)+'m '+p(s%60)+'s';
-    outs.forEach(function(e){e.textContent=txt;});
-    box.hidden=false;heroes.forEach(function(e){e.hidden=false;});
-    setTimeout(tick,1000);
-  }
-  tick();
 })();
 </script>
 <script>
